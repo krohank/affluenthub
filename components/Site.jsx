@@ -2146,7 +2146,7 @@ export default class Site extends React.Component {
       isLost: route === 'lost',
       trail: trail,
       services: services,
-      heroWords: [{ t: 'Revenue,', i: 0, br: true }, { t: 'not', i: 1 }, { t: 'just', i: 2 }, { t: 'reach.', i: 3 }],
+      heroWords: [{ t: 'Affluent', i: 0 }, { t: 'Hub', i: 1, br: true }, { t: 'AI', i: 2 }, { t: 'Marketing', i: 3, br: true }, { t: 'Agency', i: 4 }],
       proof: [{ v: '150+', t: 'brands scaled' }, { v: '₹200 Cr+', t: 'revenue influenced' }, { v: '35%', t: 'average ROAS lift in 90 days' }],
       logos1: logoRow(D.LOGOS.slice(0, 11)),
       logos2: logoRow(D.LOGOS.slice(11)),

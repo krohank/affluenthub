@@ -214,7 +214,7 @@ export default function View({ v }) {
                 <div className={"hero-copy"}>
                   {" "}
                   <p className={"lbl kick"}>
-                    {"Affluent Hub · Digital marketing agency"}
+                    {"Mumbai · India and the Gulf"}
                   </p>
                   {" "}
                   <h1 className={"h1"}>
