@@ -55,32 +55,32 @@ export default class Site extends React.Component {
           list: ['UGC content', 'CGI videos', 'AI-generated videos', 'Creative direction', 'Brand films', 'Social media content', 'Visual storytelling'],
           wild: 'Our colours, our feathers, our lives — nature created this beauty. Protect the habitats that allow the world’s wonders to exist.',
           wildShort: 'Protect the habitats that allow the world’s wonders to exist.' },
-        { key: 'elephant', proofH: 'Keywords that compound', proofT: 'A researched high-intent keyword list behind La Residency in Mumbai and Whispering Woods in Delhi NCR.', slug: 'seo', animal: 'The Elephant', service: 'SEO and organic growth', short: 'organic growth', cta: 'Discover organic growth',
+        { key: 'elephant', proofH: 'Keywords that compound', proofT: 'Researched, high-intent keyword lists built around how your buyers actually search, not just what is popular.', slug: 'seo', animal: 'The Elephant', service: 'SEO and organic growth', short: 'organic growth', cta: 'Discover organic growth',
           img: 'elephant', pos: '72% 55%', tile: '72% 55%',
           alt: 'An elephant walking along a misty forest path between tall trees',
           msg: 'Lasting growth is built over time. Strong foundations, useful content, and consistent strategy create momentum that compounds.',
           list: ['Search engine optimisation', 'Technical SEO', 'Content strategy', 'Google Business Profile', 'Local SEO', 'Organic visibility', 'Authority building'],
           wild: 'We remember the paths our ancestors walked. Will our children still have forests to walk through? Protect the ancient trees and the habitats that sustain us.',
           wildShort: 'Will our children still have forests to walk through?' },
-        { key: 'monkeys', proofH: 'Lifestyle that converts', proofT: 'Lifestyle and nature-led creatives on Meta for ATMOS, Prime Living and Berries for Birds.', slug: 'social-media', animal: 'The Monkeys', service: 'Social media and community', short: 'social media', cta: 'Explore social media',
+        { key: 'monkeys', proofH: 'Lifestyle that converts', proofT: 'Lifestyle and nature-led creatives on Meta for The Berries for Birds and other brands.', slug: 'social-media', animal: 'The Monkeys', service: 'Social media and community', short: 'social media', cta: 'Explore social media',
           img: 'monkeys', pos: '26% 45%', tile: '26% 45%',
           alt: 'A family of langur monkeys grooming each other on a branch in the canopy',
           msg: 'People connect with people, not just brands. Build conversations, create communities, and give your audience a reason to return.',
           list: ['Social media management', 'Instagram marketing', 'Community engagement', 'Content calendars', 'Influencer campaigns', 'Social media strategy'],
           wild: 'Our forest is where our families live, play, and grow. Please do not destroy the trees that give us a home.',
           wildShort: 'Please do not destroy the trees that give us a home.' },
-        { key: 'deer', proofH: 'Zero wait time', proofT: 'Every lead called within the hour, then nurtured on WhatsApp and calls. A 10 to 15% site-to-lead rate, project dependent.', slug: 'lead-generation', animal: 'The Deer', service: 'Lead generation', short: 'lead generation', cta: 'Explore lead generation',
+        { key: 'deer', proofH: 'Zero wait time', proofT: 'Every lead called within the hour, then nurtured on WhatsApp and calls. A 10 to 15% site-to-lead rate, varying by campaign.', slug: 'lead-generation', animal: 'The Deer', service: 'Lead generation', short: 'lead generation', cta: 'Explore lead generation',
           img: 'deer', pos: '84% 50%', tile: '84% 50%',
           alt: 'A spotted deer stag standing in golden morning light at the edge of the forest',
           msg: 'Reaching more people is only the beginning. The real opportunity is guiding the right prospects toward meaningful action.',
           list: ['Lead generation', 'Landing pages', 'Lead qualification', 'Conversion funnels', 'CRM integration', 'WhatsApp lead journeys', 'Customer acquisition strategy'],
           wild: 'We do not ask for your cities or your possessions. We ask for a place to live. Leave the forests standing so our young can grow up free.',
           wildShort: 'Leave the forests standing so our young can grow up free.' },
-        { key: 'tiger', proofH: '₹30 Cr in a single month', proofT: 'Luxury inventory closed for Luxofy on Google and Meta, with personal follow-up on every lead.', slug: 'real-estate', animal: 'The Tiger', service: 'Real estate marketing', short: 'real estate marketing', cta: 'Explore real estate marketing',
+        { key: 'tiger', proofH: 'From scroll to checkout', proofT: 'Shopping ads, product creative and WhatsApp follow-up, built as one funnel from first click to repeat order.', slug: 'ecommerce', animal: 'The Tiger', service: 'E-commerce and D2C growth', short: 'e-commerce growth', cta: 'Explore e-commerce growth',
           img: 'tiger', pos: '20% 55%', tile: '20% 55%',
           alt: 'A tiger walking through tall golden grass at the edge of the jungle',
-          msg: 'High-value businesses need more than visibility. They need the right audience, compelling experiences, and campaigns designed to move prospects toward real decisions.',
-          list: ['Real estate marketing', 'Luxury property campaigns', 'Qualified buyer acquisition', 'Site-visit generation', 'Property launch campaigns', 'CGI and AI property videos', 'High-value customer acquisition'],
+          msg: 'Browsers become buyers when the path to checkout is clear. We build the ads, creatives and funnels that win the first order, and the next one.',
+          list: ['D2C and e-commerce marketing', 'Shopping and catalogue ads', 'Product creatives and UGC ads', 'AI product photoshoots', 'Store conversion optimisation', 'Retention and repeat purchase', 'WhatsApp and email marketing'],
           wild: 'Every forest lost takes away part of our future. We are not here to harm you. Give us the space to live, and let our children inherit a world where tigers still roam.',
           wildShort: 'Let our children inherit a world where tigers still roam.' },
         { key: 'owl', proofH: 'Every rupee, every week', proofT: 'Weekly performance reviews with full budget transparency and live dashboards.', slug: 'analytics', animal: 'The Owl', service: 'Data and analytics', short: 'analytics', cta: 'Explore analytics',
@@ -90,7 +90,7 @@ export default class Site extends React.Component {
           list: ['Marketing analytics', 'Attribution', 'Performance dashboards', 'Funnel analysis', 'Audience insights', 'AI-assisted reporting', 'Strategic optimisation'],
           wild: 'The forest speaks in ways you may not hear. Every disappearing species, every silent branch, and every lost tree tells a story. Listen before it is too late.',
           wildShort: 'Every lost tree tells a story. Listen before it is too late.' },
-        { key: 'croc', proofH: 'Pages that bring the visit', proofT: 'Landing pages built in-house for every campaign, so Google and Meta clicks turn into site visits.', slug: 'web-development', animal: 'The Crocodile', service: 'Websites and conversion', short: 'web experiences', cta: 'Explore web experiences',
+        { key: 'croc', proofH: 'Pages that convert the click', proofT: 'Landing pages built in-house for every campaign, so Google and Meta clicks turn into enquiries and sales.', slug: 'web-development', animal: 'The Crocodile', service: 'Websites and conversion', short: 'web experiences', cta: 'Explore web experiences',
           img: 'croc', pos: '22% 62%', tile: '22% 62%',
           alt: 'A crocodile resting on a riverbank in the morning mist',
           msg: 'Your website should do more than look good. It should communicate clearly, build trust, and make the next step effortless.',
@@ -135,40 +135,35 @@ export default class Site extends React.Component {
       },
 
       LOGOS: [
-        ['/assets/logos/ditya-construction.png', 'Ditya Construction', 1.15], ['/assets/logos/sobha-realty.png', 'Sobha Realty', 1], ['/assets/logos/luxofy.png', 'Luxofy', 1.05],
-        ['/assets/logos/the-adwaith-by-sanjeevini.png', 'The Adwaith by Sanjeevini', 1.1], ['/assets/logos/the-berries-for-birds.png', 'The Berries for Birds', 1.25], ['/assets/logos/tribe-group.png', 'Tribe Group', 0.9],
-        ['/assets/logos/ranav-group.png', 'Ranav Group', 1.2], ['/assets/logos/jaydeep-group.png', 'Jaydeep Group', 1.1], ['/assets/logos/nandivardhan-group.png', 'Nandivardhan Group', 1.15],
-        ['/assets/logos/jangid-group.png', 'Jangid Group', 1.15], ['/assets/logos/atmos.png', 'ATMOS', 1.1], ['/assets/logos/nava-nithya-elite.png', 'Nava Nithya Elite', 1.15],
-        ['/assets/logos/balaji-constructions.png', 'Balaji Constructions', 1.25], ['/assets/logos/sapthagiri-developers.png', 'Sapthagiri Developers', 1.2], ['/assets/logos/prime-living.png', 'Prime Living', 0.85],
-        ['/assets/logos/smart-agro.png', 'Smart Agro', 0.85], ['/assets/logos/best-properties.png', 'Best Properties', 1.35], ['/assets/logos/godrej-properties.png', 'Godrej Properties', 0.85],
+        ['/assets/logos/the-berries-for-birds.png', 'The Berries for Birds', 1.25], ['/assets/logos/smart-agro.png', 'Smart Agro', 0.85], ['/assets/logos/luxofy.png', 'Luxofy', 1.05],
+        ['/assets/logos/tribe-group.png', 'Tribe Group', 0.9], ['/assets/logos/atmos.png', 'ATMOS', 1.1], ['/assets/logos/prime-living.png', 'Prime Living', 0.85],
+        ['/assets/logos/sobha-realty.png', 'Sobha Realty', 1], ['/assets/logos/godrej-properties.png', 'Godrej Properties', 0.85], ['/assets/logos/ditya-construction.png', 'Ditya Construction', 1.15],
+        ['/assets/logos/the-adwaith-by-sanjeevini.png', 'The Adwaith by Sanjeevini', 1.1], ['/assets/logos/ranav-group.png', 'Ranav Group', 1.2], ['/assets/logos/jaydeep-group.png', 'Jaydeep Group', 1.1],
+        ['/assets/logos/nandivardhan-group.png', 'Nandivardhan Group', 1.15], ['/assets/logos/jangid-group.png', 'Jangid Group', 1.15], ['/assets/logos/nava-nithya-elite.png', 'Nava Nithya Elite', 1.15],
+        ['/assets/logos/balaji-constructions.png', 'Balaji Constructions', 1.25], ['/assets/logos/sapthagiri-developers.png', 'Sapthagiri Developers', 1.2], ['/assets/logos/best-properties.png', 'Best Properties', 1.35],
         ['/assets/logos/prestige-group.png', 'Prestige Group', 1.35], ['/assets/logos/lodha.png', 'Lodha', 0.85], ['/assets/logos/damac.png', 'DAMAC', 0.62]
       ],
 
       CASES: [
-        { client: 'Luxofy', ind: 'Real estate · Luxury', intro: 'Concierge to luxury realty.',
-          challenge: 'Reach high-net-worth buyers for luxury homes and turn enquiries into closed deals.',
-          strategy: 'Google and Meta campaigns built around high-net-worth buyers.',
-          execution: 'Every lead was called and messaged on WhatsApp by our team, working alongside Luxofy’s sales desk.',
-          metric: '₹30 Cr', metricT: 'Closed in a single month', outcome: 'Closed sales, not just enquiries.' },
-        { client: 'Ditya Luxuria', ind: 'Real estate · Mumbai', intro: 'Ditya Construction. 33-storey residences in Vasai.',
-          challenge: 'Launch a 33-storey residential project with a rent-till-possession offer.',
-          strategy: 'A high-intent keyword build on Google Search, supported by Meta.',
-          execution: 'Weekly bid reviews, and every lead called within the hour.',
-          metric: '', metricT: '', outcome: 'Outcome to be confirmed by the client.' },
         { client: 'Lending platform', ind: 'Fintech · Lending', intro: 'A digital lending brand (name withheld).',
           challenge: 'Bring in more qualified borrowers for the same spend.',
           strategy: 'A campaign strategy and a full budget audit.',
           execution: 'A clear plan for what to cut, what to scale, and where to move budget.',
           metric: '', metricT: '', outcome: 'Outcome to be confirmed by the client.' },
-        { client: 'The Adwaith', ind: 'Real estate · Bangalore', intro: 'Sanjeevini Group. Luxury residences.',
-          challenge: 'Market a luxury residential project to serious buyers in Bangalore.',
-          strategy: 'Full-funnel paid media across Google, Meta and LinkedIn.',
-          execution: 'Creative testing before scaling spend, funnels on all three channels, and weekly optimisation.',
-          metric: '', metricT: '', outcome: 'Campaign running.' },
-        { client: 'Sobha Realty', ind: 'Real estate · Dubai', intro: 'Campaigns for residents and global investors.',
-          challenge: 'Reach Dubai residents and international investors for luxury property.',
-          strategy: 'Campaigns on Google Search and Meta.',
-          execution: 'Creative written for Dubai’s luxury market, with separate campaigns for local and international buyers.',
+        { client: 'Luxofy', ind: 'Real estate · Luxury', intro: 'Concierge to luxury realty.',
+          challenge: 'Reach high-net-worth buyers for luxury homes and turn enquiries into closed deals.',
+          strategy: 'Google and Meta campaigns built around high-net-worth buyers.',
+          execution: 'Every lead was called and messaged on WhatsApp by our team, working alongside Luxofy’s sales desk.',
+          metric: '₹30 Cr', metricT: 'Closed in a single month', outcome: 'Closed sales, not just enquiries.' },
+        { client: 'Beauty and fragrance brands', ind: 'D2C · Beauty', intro: 'Lipstick, perfume and haircare (names withheld).',
+          challenge: 'Give every product a video ad that stops the scroll on Instagram and Meta.',
+          strategy: 'Short vertical video ads, one concept per product, in AI-generated and shot-footage formats.',
+          execution: 'Scripts, visuals, edit and sound made in-house by our creative team.',
+          metric: '', metricT: '', outcome: 'Outcome to be confirmed by the client.' },
+        { client: 'The Berries for Birds', ind: 'D2C · Nature products', intro: 'Lifestyle and nature-led creative.',
+          challenge: 'Make a nature-led product feel like part of everyday life on Meta.',
+          strategy: 'Lifestyle and UGC-style creatives built for the Meta feed.',
+          execution: 'Concepts, scripts and edits produced in-house by our creative team.',
           metric: '', metricT: '', outcome: 'Outcome to be confirmed by the client.' }
       ]
     };
@@ -282,7 +277,7 @@ export default class Site extends React.Component {
       this.jumpTo(el ? el.getBoundingClientRect().top + this.scroller().scrollTop - 64 : 0);
     } else this.jumpTo(0);
     if (this.el.svcSel) this.el.svcSel.value = R.route === 'contact' && R.sub && this.D().ANIMALS.some(function (a) { return a.slug === R.sub; }) ? R.sub : '';
-    var titles = { home: 'Affluent Hub — The Jungle Has a Voice', services: 'Services — Affluent Hub', work: 'Case studies — Affluent Hub', about: 'About us — Affluent Hub', insights: 'Insights — Affluent Hub', contact: 'Contact — Affluent Hub', privacy: 'Privacy and terms — Affluent Hub', lost: 'Page not found — Affluent Hub' };
+    var titles = { home: 'Affluent Hub — Digital Marketing Agency for India and the Gulf', services: 'Services — Affluent Hub', work: 'Case studies — Affluent Hub', about: 'About us — Affluent Hub', insights: 'Insights — Affluent Hub', contact: 'Contact — Affluent Hub', privacy: 'Privacy and terms — Affluent Hub', lost: 'Page not found — Affluent Hub' };
     if (R.route === 'services' && R.sub) { var a = this.D().ANIMALS.filter(function (x) { return x.slug === R.sub; })[0]; if (a) titles.services = a.service + ' — Affluent Hub'; }
     if (this.state.live) { try { document.title = titles[R.route] || titles.home; } catch (err) {} }
     this.measure();
@@ -1960,6 +1955,7 @@ export default class Site extends React.Component {
         capCls: 'cap ' + (capL ? 'cap-l' : 'cap-r') + (capTop ? ' cap-top' : '') + (D.CH && D.CH[a.key] && D.CH[a.key].narrow ? ' cap-narrow' : ''), wildCls: 'cap-wild ' + (capL ? 'wr' : 'wl') + (D.CH && D.CH[a.key] && D.CH[a.key].wtop ? ' wtop' : ''),
         kid: D.KIDS[a.key] && !D.KIDS[a.key].baked ? D.KIDS[a.key].src : '', kidAlt: D.KIDS[a.key] ? D.KIDS[a.key].alt : '',
         gridImg: (D.KIDS[a.key] && D.KIDS[a.key].still) || img(stillKey + 'M') || img(stillKey),
+        contactHref: a.contactHref,
         wa: waTo('Hi Affluent Hub, I would like to talk about ' + a.service.toLowerCase() + '.'),
         mail: mailTo('Enquiry about ' + a.service, 'Hi Affluent Hub, I would like to talk about ' + a.service.toLowerCase() + '.')
       };
@@ -1982,9 +1978,9 @@ export default class Site extends React.Component {
 
     var lionLines = [
       '“Welcome to our world.',
-      'I guard this jungle. For 150+ real estate brands across India and Dubai, we guard what matters most: the path from a click to a closed sale.',
+      'I guard this jungle. For 150+ brands across India and the Gulf, we guard what matters most: the path from a click to a customer.',
       'Every lead gets a call within the hour. Every rupee is visible on a live dashboard. One senior strategist owns your account, with no juniors and no handoffs.',
-      'Come. Let us show you how ₹30 crore of luxury inventory closed in a single month.”'
+      'Come. Let us show you how we lift ROAS by 35% on average within 90 days.”'
     ].map(function (t, i) { return { t: t, i: String(i), cls: 'dl' }; });
 
     var finalWords = 'Our future is a world that grows without destroying what matters.'.split(' ').map(function (t, i) { return { t: t, i: String(i) }; });
@@ -2002,7 +1998,7 @@ export default class Site extends React.Component {
       { v: '150', pre: '', to: 150, u: '+', t: 'Brands scaled across India, Dubai and beyond' },
       { v: '₹200', pre: '₹', to: 200, u: ' Cr+', t: 'Revenue influenced by our campaigns' },
       { v: '35', pre: '', to: 35, u: '%', t: 'Average ROAS lift within 90 days of starting' },
-      { v: '₹30', pre: '₹', to: 30, u: ' Cr', t: 'Closed for one luxury real estate client in a single month' }
+      { v: '1', pre: '', to: 1, u: ' hr', t: 'The longest any new lead waits for a call from our team' }
     ].map(function (s, i) { s.d = (i * 0.08) + 's'; return s; });
 
     var cases = this.D().CASES.map(function (c, i) { return Object.assign({}, c, { hasMetric: !!c.metric, noMetric: !c.metric, d: (i * 0.1) + 's' }); });
@@ -2012,7 +2008,7 @@ export default class Site extends React.Component {
       { animal: 'The Peacock', t: 'Creative-first strategy', p: 'Work that earns attention because it is worth looking at, built around a plan rather than a trend.' },
       { animal: 'The Owl', t: 'Data-driven decisions', p: 'Tracking set up properly from day one, live dashboards, and honest reporting on what is and isn’t working.' },
       { animal: 'The Monkeys', t: 'Integrated marketing and automation', p: 'Strategy, creative, media, automation and web under one roof, all working from the same plan.' },
-      { animal: 'The Deer', t: 'Measurable business outcomes', p: 'We report on qualified leads, site visits, sales and revenue. Likes are not a business result.' },
+      { animal: 'The Deer', t: 'Measurable business outcomes', p: 'We report on qualified leads, sales and revenue. Likes are not a business result.' },
       { animal: 'The Lion', t: 'Tailored, never one-size-fits-all', p: 'Every plan starts with your numbers and your market, then decides where the money should go.' }
     ].map(function (w, i) { w.n = '0' + (i + 1); w.d = (i % 3) * 0.08 + 's'; return w; });
 
@@ -2031,7 +2027,7 @@ export default class Site extends React.Component {
       { by: 'The Eagle · Performance marketing', img: img('eagleM'), pos: '24% 40%', t: 'Working title: when to scale a campaign, and when to stop', p: 'Article to be written by the Affluent Hub team.' },
       { by: 'The Elephant · SEO', img: img('elephantM'), pos: '72% 55%', t: 'Working title: getting found in AI search results', p: 'Article to be written by the Affluent Hub team.' },
       { by: 'The Deer · Lead generation', img: img('deerM'), pos: '84% 50%', t: 'Working title: why cheap leads are often the most expensive', p: 'Article to be written by the Affluent Hub team.' },
-      { by: 'The Tiger · Real estate', img: img('tigerM'), pos: '20% 55%', t: 'Working title: filling site visits for a new project launch', p: 'Article to be written by the Affluent Hub team.' }
+      { by: 'The Tiger · E-commerce', img: img('tigerM'), pos: '20% 55%', t: 'Working title: turning a first order into a repeat customer', p: 'Article to be written by the Affluent Hub team.' }
     ];
 
     var navItems = [['services', 'Services'], ['work', 'Case studies'], ['about', 'About'], ['insights', 'Insights'], ['contact', 'Contact']].map(function (n) {

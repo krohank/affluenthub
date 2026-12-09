@@ -1,7 +1,7 @@
 import './globals.css';
 
 export const metadata = {
-  title: 'Affluent Hub — The Jungle Has a Voice',
+  title: 'Affluent Hub — Digital Marketing Agency for India and the Gulf',
   icons: {
     icon: [
       { url: '/icon.svg', type: 'image/svg+xml' },
@@ -9,7 +9,7 @@ export const metadata = {
     ],
     apple: '/apple-touch-icon.png',
   },
-  description: 'Affluent Hub is a growth marketing agency for India and the Gulf: performance marketing, SEO, creative, social, lead generation, real estate marketing, analytics, AI automation and websites.',
+  description: 'Affluent Hub is an AI-powered digital marketing agency in Mumbai serving India and the Gulf: performance marketing, SEO, creative, social media, lead generation, e-commerce growth, analytics, AI automation and websites.',
 };
 
 export const viewport = {

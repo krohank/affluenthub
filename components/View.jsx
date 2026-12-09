@@ -212,7 +212,7 @@ export default function View({ v }) {
                       ))}
                     </span>
                     <span className={"h1b"}>
-                      {"₹30 Cr of luxury inventory closed in one month"}
+                      {"Strategy · Creative · Performance · AI automation"}
                     </span>
                   </h1>
                   {" "}
@@ -221,10 +221,10 @@ export default function View({ v }) {
                   </p>
                   {" "}
                   <div className={"ctas"}>
-                    <a className={"btn-gold mag"} href={"/"} data-go={"welcome"}>
+                    <a className={"wood-btn mag"} href={"/"} data-go={"welcome"}>
                       {"Explore our world"}
                     </a>
-                    <a className={"btn-line mag"} href={"/"} data-go={"film"}>
+                    <a className={"wood-btn alt mag"} href={"/"} data-go={"film"}>
                       {"Discover what we do"}
                     </a>
                   </div>
@@ -567,18 +567,11 @@ export default function View({ v }) {
                             </ul>
                             {" "}
                             <div className={"cap-links"}>
-                              <a className={"tlink"} href={$s(b?.href)}>
-                                {`${$s(b?.cta)} `}
-                                <svg width={"14"} height={"14"} viewBox={"0 0 14 14"} aria-hidden={"true"}>
-                                  <path d={"M1 7h12M8 2l5 5-5 5"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.5"} />
-                                </svg>
-                              </a>
-                              <a className={"wood-btn sm wood-mail"} href={$s(b?.mail)} aria-label={`Email us about ${$s(b?.short)}`}>
-                                <svg className={"mail-ic"} width={"18"} height={"18"} viewBox={"0 0 16 16"} aria-hidden={"true"}>
-                                  <path d={"M1.5 3.5h13v9h-13zM1.5 4l6.5 5 6.5-5"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.4"} strokeLinejoin={"round"} />
-                                </svg>
-                                {"Email us"}
-                              </a>
+                              <a className={"wood-btn sm"} href={$s(b?.href)}>
+                                {`${$s(b?.cta)} `}<svg className={"arr"} width={"14"} height={"14"} viewBox={"0 0 14 14"} aria-hidden={"true"}><path d={"M1 7h12M8 2l5 5-5 5"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.6"} strokeLinecap={"round"} strokeLinejoin={"round"} /></svg></a>
+                              <a className={"wood-btn sm alt"} href={$s(b?.contactHref)} aria-label={`Contact us about ${$s(b?.short)}`}>
+  {"Contact us"}
+</a>
                             </div>
                             {" "}
                             <p className={"cap-wild-m"}>
@@ -710,15 +703,11 @@ export default function View({ v }) {
                                 {`“${$s(b?.wildShort)}”`}
                               </p>
                               <div className={"cap-links"}>
-                                <a className={"tlink"} href={$s(b?.href)}>
-                                  {`${$s(b?.cta)}`}
-                                </a>
-                                <a className={"wood-btn sm wood-mail"} href={$s(b?.mail)} aria-label={`Email us about ${$s(b?.short)}`}>
-                                  <svg className={"mail-ic"} width={"18"} height={"18"} viewBox={"0 0 16 16"} aria-hidden={"true"}>
-                                    <path d={"M1.5 3.5h13v9h-13zM1.5 4l6.5 5 6.5-5"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.4"} strokeLinejoin={"round"} />
-                                  </svg>
-                                  {"Email us"}
-                                </a>
+                                <a className={"wood-btn sm"} href={$s(b?.href)}>
+                                  {`${$s(b?.cta)}`}<svg className={"arr"} width={"14"} height={"14"} viewBox={"0 0 14 14"} aria-hidden={"true"}><path d={"M1 7h12M8 2l5 5-5 5"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.6"} strokeLinecap={"round"} strokeLinejoin={"round"} /></svg></a>
+                                <a className={"wood-btn sm alt"} href={$s(b?.contactHref)} aria-label={`Contact us about ${$s(b?.short)}`}>
+  {"Contact us"}
+</a>
                               </div>
                             </div>
                             {" "}
@@ -919,12 +908,7 @@ export default function View({ v }) {
                 </div>
                 {" "}
                 <div className={"res-more rv"}>
-                  <a className={"tlink"} href={"/work/"}>
-                    {"See every case study "}
-                    <svg width={"14"} height={"14"} viewBox={"0 0 14 14"} aria-hidden={"true"}>
-                      <path d={"M1 7h12M8 2l5 5-5 5"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.5"} />
-                    </svg>
-                  </a>
+                  <a className={"wood-btn"} href={"/work/"}>{"See every case study"}<svg className={"arr"} width={"14"} height={"14"} viewBox={"0 0 14 14"} aria-hidden={"true"}><path d={"M1 7h12M8 2l5 5-5 5"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.6"} strokeLinecap={"round"} strokeLinejoin={"round"} /></svg></a>
                 </div>
                 {" "}
               </div>
@@ -1001,12 +985,7 @@ export default function View({ v }) {
                   <h2 className={"cons-h"}>
                     {"Do not cut down the future. Protect the forests that protect us."}
                   </h2>
-                  <a className={"tlink"} href={"https://www.wwfindia.org/"} target={"_blank"} rel={"noopener"}>
-                    {"Learn about forest and wildlife conservation "}
-                    <svg width={"14"} height={"14"} viewBox={"0 0 14 14"} aria-hidden={"true"}>
-                      <path d={"M1 7h12M8 2l5 5-5 5"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.5"} />
-                    </svg>
-                  </a>
+                  <a className={"wood-btn sm alt"} href={"https://www.wwfindia.org/"} target={"_blank"} rel={"noopener"}>{"Learn about forest and wildlife conservation"}<svg className={"arr"} width={"14"} height={"14"} viewBox={"0 0 14 14"} aria-hidden={"true"}><path d={"M1 7h12M8 2l5 5-5 5"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.6"} strokeLinecap={"round"} strokeLinejoin={"round"} /></svg></a>
                   <p className={"cons-note"}>
                     {"Affluent Hub is a marketing agency, not a conservation charity. This is our way of using our voice."}
                   </p>
@@ -1041,7 +1020,7 @@ export default function View({ v }) {
                   </p>
                   {" "}
                   <div className={"ctas rv"}>
-                    <a className={"btn-gold mag"} href={$s(v?.waLink)} target={"_blank"} rel={"noopener"}>
+                    <a className={"wood-btn mag"} href={$s(v?.waLink)} target={"_blank"} rel={"noopener"}>
                       {"Book a strategy call"}
                     </a>
                   </div>
@@ -1192,14 +1171,8 @@ export default function View({ v }) {
                       </div>
                       {" "}
                       <div className={"cap-links svc-actions"}>
-                        <a className={"btn-gold"} href={$s(a?.contactHref)}>
+                        <a className={"wood-btn"} href={$s(a?.contactHref)}>
                           {`Talk to us about ${$s(a?.short)}`}
-                        </a>
-                        <a className={"wood-btn sm wood-mail"} href={$s(a?.mail)} aria-label={`Email us about ${$s(a?.short)}`}>
-                          <svg className={"mail-ic"} width={"18"} height={"18"} viewBox={"0 0 16 16"} aria-hidden={"true"}>
-                            <path d={"M1.5 3.5h13v9h-13zM1.5 4l6.5 5 6.5-5"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.4"} strokeLinejoin={"round"} />
-                          </svg>
-                          {"Email us"}
                         </a>
                       </div>
                       {" "}
@@ -1488,7 +1461,7 @@ export default function View({ v }) {
                   </div>
                   {" "}
                   <div style={$css("align-self: end;")}>
-                    <a className={"btn-gold"} href={"/contact/"}>
+                    <a className={"wood-btn"} href={"/contact/"}>
                       {"Visit or call us"}
                     </a>
                   </div>
@@ -1613,7 +1586,7 @@ export default function View({ v }) {
                           {`${$s(v?.sentWaLabel)}`}
                         </a>
                         {v?.mailFail ? (
-                          <a className={"btn-line"} href={$s(v?.sentMail)}>
+                          <a className={"wood-btn alt"} href={$s(v?.sentMail)}>
                             {"Email connect@afluenthub.com"}
                           </a>
                         ) : null}
@@ -1844,7 +1817,7 @@ export default function View({ v }) {
                 <p className={"sec-p"} style={$css("margin-bottom: 30px;")}>
                   {"This page doesn’t exist, or the path has grown over. Let the lion lead you back."}
                 </p>
-                <a className={"btn-gold"} href={"/"}>
+                <a className={"wood-btn"} href={"/"}>
                   {"Back to the jungle"}
                 </a>
               </div>
