@@ -4,6 +4,7 @@
 import React from 'react';
 import Lenis from 'lenis';
 import View from './View';
+import IntroFilm from './IntroFilm';
 
 var WA_NUMBER = '918779777421';
 /* contact form → email. The site is a static export (no server), so a relay posts the form to this inbox.
@@ -186,12 +187,12 @@ export default class Site extends React.Component {
   constructor(props) {
     super(props);
     var r = this.parseRoute(typeof location !== 'undefined' ? location.pathname : (props.path || '/'));
-    this.state = { live: false, decided: false, reduce: false, vh: 900, route: r.r, sub: r.s, sent: false, sentWa: '', sentName: '', sentMail: '', sending: false, mailOk: true, menuOpen: false, sound: false, heroFail: false, heroStage: 0, heroPlaying: false };
+    this.state = { live: false, decided: false, reduce: false, vh: 900, route: r.r, sub: r.s, sent: false, sentWa: '', sentName: '', sentMail: '', sending: false, mailOk: true, menuOpen: false, sound: false, heroFail: false, heroStage: 0, heroPlaying: false, mono: false };
     this.hiRamp = 0;   /* 0 → 1 load-in of the hero headline now that the page opens straight on the lion */
     this.el = {};
     this.rf = {};
     var self = this;
-    ['root', 'dust', 'veil', 'nav', 'trail', 'hero', 'heroVid', 'philoVid', 'eco', 'cons', 'final', 'form', 'svcSel', 'speak', 'film', 'rail', 'railN', 'railFill', 'railName', 'marq1', 'marq2', 'filmGl', 'speakGl', 'finalGl', 'ctaGl', 'say', 'cub', 'cubArt', 'heroRail', 'heroSeq', 'philoSeq', 'filmSeq'].forEach(function (n) {
+    ['root', 'dust', 'veil', 'nav', 'trail', 'hero', 'heroVid', 'philoVid', 'eco', 'cons', 'final', 'form', 'svcSel', 'speak', 'film', 'rail', 'railN', 'railFill', 'railName', 'marq1', 'marq2', 'filmGl', 'speakGl', 'finalGl', 'ctaGl', 'say', 'cub', 'cubArt', 'heroRail', 'heroSeq', 'philoSeq', 'filmSeq', 'mono', 'monoCv'].forEach(function (n) {
       self.rf[n] = function (e) { self.el[n] = e; };
     });
     this.vals = new WeakMap();
@@ -268,7 +269,8 @@ export default class Site extends React.Component {
     clearTimeout(this.tRoute);
     this.tRoute = setTimeout(function () {
       if (self.dead) return;
-      self.setState({ route: R.r, sub: R.s, sent: false, sentWa: '', menuOpen: false });
+      window.__ahMonoDone = true;
+      self.setState({ route: R.r, sub: R.s, sent: false, sentWa: '', menuOpen: false, mono: false });
     }, fast ? 0 : 420);
   }
 
@@ -284,6 +286,7 @@ export default class Site extends React.Component {
     if (R.route === 'services' && R.sub) { var a = this.D().ANIMALS.filter(function (x) { return x.slug === R.sub; })[0]; if (a) titles.services = a.service + ' — Affluent Hub'; }
     if (this.state.live) { try { document.title = titles[R.route] || titles.home; } catch (err) {} }
     this.measure();
+    if (R.route === 'home' && R.mono) this.startMono(); else { this.stopMono(); this.monoPreOff(); }
     if (R.route === 'home') this.startHero(); else { this.stopHero(); if (this.state.heroPlaying) this.setState({ heroPlaying: false }); }
     var main = document.getElementById('main');
     if (main && this.routed) { main.setAttribute('tabindex', '-1'); try { main.focus({ preventScroll: true }); } catch (err) {} }
@@ -347,7 +350,12 @@ export default class Site extends React.Component {
     var live = this.wantLive();
     try { this.heroSeen = window.sessionStorage.getItem('ahj-hero') === '1'; } catch (err) { this.heroSeen = false; }
     this.lastW = window.innerWidth;
-    this.setState({ live: live, decided: true, reduce: reduce, vh: live ? Math.round(window.innerHeight) : 900 });
+    /* the golden intro film plays first on a fresh visit to the home page (?intro=0 skips it, ?intro=1 forces it) */
+    var qs = location.search || '';
+    var wantMono = live && !reduce && this.state.route === 'home' && !window.__ahMonoDone && !location.hash && qs.indexOf('intro=0') < 0 &&
+      (qs.indexOf('intro=1') >= 0 || (window.pageYOffset || 0) < 60);
+    if (!wantMono) this.monoPreOff();
+    this.setState({ live: live, decided: true, reduce: reduce, vh: live ? Math.round(window.innerHeight) : 900, mono: wantMono });
     if (live && !reduce) this.startLenis();
     if (location.hash.indexOf('#/') === 0) { var legacy = location.hash.slice(1); try { history.replaceState(null, '', legacy); } catch (err) {} this.transition(this.parseRoute(legacy)); }
     document.addEventListener('scroll', this.onScroll, { passive: true, capture: true });
@@ -372,6 +380,7 @@ export default class Site extends React.Component {
       var live = this.wantLive();
       if (live !== this.state.live) { this.setState({ live: live, vh: live ? Math.round(window.innerHeight) : 900 }); return; }
     }
+    if (this.state.mono && (!this.state.live || this.state.reduce)) { this.stopMono(); this.monoPreOff(); this.setState({ mono: false }); return; }
     this.vals = new WeakMap();
     var key = this.state.route + '/' + this.state.sub + '/' + this.state.decided;
     if (key !== this.routeKey) { this.routeKey = key; this.afterRoute(); return; }
@@ -380,6 +389,7 @@ export default class Site extends React.Component {
 
   componentWillUnmount() {
     this.dead = true;
+    this.stopMono();
     if (this.lenis) { try { this.lenis.destroy(); } catch (err) {} this.lenis = null; }
     document.removeEventListener('scroll', this.onScroll, { capture: true });
     window.removeEventListener('resize', this.onResize);
@@ -475,7 +485,8 @@ export default class Site extends React.Component {
     try { window.sessionStorage.setItem('ahj-hero', '1'); } catch (err) {}
     this.heroSeen = true;
     this.hiRamp = 0; this.hiT0 = 0;
-    if (seen) { this.heroTo(1); this.ht2 = setTimeout(function () { self.heroTo(2); }, 600); }
+    if (this.state.mono) this.heroPending = true;   /* the intro plays first: the headline arrives as the hero scrolls in */
+    else if (seen) { this.heroTo(1); this.ht2 = setTimeout(function () { self.heroTo(2); }, 600); }
     else if (this.walkHold()) this.heroPending = true;
     else {
       this.ht1 = setTimeout(function () { self.heroTo(1); }, 250);
@@ -578,6 +589,38 @@ export default class Site extends React.Component {
     var pr = v.play();
     if (pr && pr.catch) pr.catch(function (err) { if (!err || err.name !== 'AbortError') fail(); });
     if (!seen) this.ht0 = setTimeout(function () { if (!started) stage(0, 1800); }, 2400);
+  }
+
+  /* ---------- intro film ---------- */
+
+  monoPreOff() {
+    try { document.documentElement.classList.remove('mono-pre'); } catch (err) {}
+  }
+
+  startMono() {
+    var self = this, cv = this.el.monoCv;
+    if (!cv) { this.monoPreOff(); return; }
+    this.stopMono();
+    var portrait = window.innerWidth / Math.max(1, window.innerHeight) < 0.9;
+    var film = new IntroFilm(cv, {
+      count: 96,
+      portrait: portrait,
+      dir: portrait ? '/intro/m/' : '/intro/d/',
+      max: portrait ? 36 : 26,
+      onReady: function () { self.dirty = true; self.kick(); setTimeout(function () { self.monoPreOff(); }, 60); }
+    });
+    film.onDecoded = function () { self.kick(); };
+    cv.__film = film;   /* handy in the console: $0.__film */
+    this.film = film;
+    clearTimeout(this.tMono);
+    this.tMono = setTimeout(function () { self.monoPreOff(); }, 1800);   /* never leave the page hidden if the first frame is slow */
+    this.dirty = true;
+    this.kick();
+  }
+
+  stopMono() {
+    clearTimeout(this.tMono);
+    if (this.film) { this.film.dispose(); this.film = null; }
   }
 
   heroTo(n) {
@@ -702,6 +745,7 @@ export default class Site extends React.Component {
     if (this.tickCounters(now)) more = true;
     if (this.livingStep(now, dt)) more = true;
     if (anim && this.scrubStep(dt)) more = true;
+    if (this.film && this.film.step(dt)) more = true;
     if (this.seqStep(dt)) more = true;
     if (anim && this.filmSeqStep(dt)) more = true;
     if (this.audioStep(dt)) more = true;
@@ -784,6 +828,23 @@ export default class Site extends React.Component {
     if (E.eco && !E.eco.classList.contains('in') && E.eco.getBoundingClientRect().top < vh * 0.65) E.eco.classList.add('in');
 
     if (!anim) return;
+
+    // intro film
+    if (E.mono && this.film) {
+      var mr = E.mono.getBoundingClientRect();
+      var mp = clamp(-mr.top / Math.max(1, mr.height - vh));
+      var near = mr.bottom > -vh * 0.6 && mr.top < vh * 1.2;
+      this.film.setVisible(near);
+      if (near) {
+        var cw = E.monoCv.clientWidth, ch = E.monoCv.clientHeight;
+        this.film.size(cw, ch, Math.min(window.devicePixelRatio || 1, cw > 1500 ? 1 : 1.5));
+        this.film.set(mp);
+      }
+      this.put(E.mono, '--mt', (1 - ss(0.0, 0.05, mp)).toFixed(3));        /* headline */
+      this.put(E.mono, '--mc', (1 - ss(0, 0.04, mp)).toFixed(3));            /* scroll cue */
+      this.put(E.mono, '--mf', ss(0.78, 0.97, mp).toFixed(3));              /* dissolve to the dark the hero opens from */
+      this.put(E.mono, '--ms', (1 - ss(0.9, 0.99, mp)).toFixed(3));          /* skip button */
+    }
 
     // hero
     if (E.hero && E.hero.classList.contains('story')) {
@@ -1828,6 +1889,7 @@ export default class Site extends React.Component {
   onMove(e) {
     this.ptrX = e.clientX / Math.max(1, window.innerWidth) * 2 - 1;
     this.ptrY = e.clientY / Math.max(1, window.innerHeight) * 2 - 1;
+    if (this.film) { this.film.pointer(this.ptrX, this.ptrY); this.kick(); }
     var t = e.target && e.target.closest ? e.target.closest('.mag') : null;
     if (this.magEl && this.magEl !== t) { this.magEl.style.transform = ''; this.magEl = null; }
     if (!t || this.state.reduce) return;
@@ -2051,6 +2113,7 @@ export default class Site extends React.Component {
       A: A,
       heroCls: 'hero' + (story ? ' story' : '') + (S.heroPlaying ? ' playing' : '') + (S.heroStage >= 1 ? ' s1' : '') + (S.heroStage >= 2 ? ' s2' : ''),
       storyMode: story,
+      mono: !!S.mono && anim,
       speakMode: !story,
       hasCub: story && !!A.cubSheet && !!this.D().CUB,
       cubBs: this.D().CUB ? (this.D().CUB.cols * 100) + '% ' + (this.D().CUB.rows * 100) + '%' : '100% 100%',

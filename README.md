@@ -18,6 +18,7 @@ This writes the finished site to the `out` folder — plain HTML, CSS, JS and im
 On Vercel you can also import the folder as a Next.js project; it detects everything itself.
 
 ## Where things are
+- `components/IntroFilm.js` + `components/introXf.js` — the opening scroll film (golden AFFLUENT HUB monolith, flying through the "U" into the jungle). The frames are in `public/intro/d` (desktop) and `public/intro/m` (phone). It plays on every fresh visit to the home page, then scrolls into the lion hero. Add `?intro=0` to the address to skip it, `?intro=1` to force it. The Skip intro button jumps straight to the lion.
 - `components/WalkThrough.jsx` — the old "Welcome to the jungle" walk-through. No longer used: the home page now opens straight on the lion hero.
 - `components/Site.jsx` — page logic: smooth scrolling (Lenis), the lion hero, the specialists film, routing, the contact form.
   - WhatsApp number: `WA_NUMBER`, contact email: `MAIL_TO`, form relay: `FORM_URL` (FormSubmit) — all at the top of the file.

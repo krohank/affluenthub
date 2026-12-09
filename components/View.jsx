@@ -156,6 +156,25 @@ export default function View({ v }) {
         {v?.isHome ? (
           <>
             {" "}
+            {v?.mono ? (
+              <section className={"mono"} ref={v?.rf?.mono} id={"intro"} aria-label={"Introduction"}>
+                <div className={"mono-pin"}>
+                  <canvas className={"mono-cv"} ref={v?.rf?.monoCv} aria-hidden={"true"} />
+                  <div className={"mono-shade"} aria-hidden={"true"} />
+                  <div className={"mono-copy"}>
+                    <p className={"mono-line serif"}>{"Digital marketing, delivered."}</p>
+                    <p className={"mono-sub"}>{"Strategy · Creative · Performance · AI automation"}</p>
+                  </div>
+                  <div className={"mono-cue"} aria-hidden={"true"}>
+                    <span>{"Scroll to enter the jungle"}</span>
+                    <i />
+                  </div>
+                  <a className={"wood-btn sm alt mono-skip"} href={"/"} data-go={"top"}>{"Skip intro"}</a>
+                  <div className={"mono-dark"} aria-hidden={"true"} />
+                </div>
+              </section>
+            ) : null}
+            {" "}
             <section className={$s(v?.heroCls)} ref={v?.rf?.hero} data-trail={"0"} id={"top"}>
               {" "}
               {v?.storyMode ? (

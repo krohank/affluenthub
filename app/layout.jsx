@@ -19,10 +19,18 @@ export const viewport = {
   themeColor: '#050806',
 };
 
+/* Runs before first paint: on a fresh visit to the home page the intro film plays first, so the lion hero is held back
+   (html.mono-pre) until the page has hydrated and decided. Site.jsx removes the class; the timer is only a safety net. */
+var MONO_PRE = "(function(){try{var d=document.documentElement,p=location.pathname,q=location.search;" +
+  "if((p==='/'||p==='/index.html')&&!location.hash&&q.indexOf('intro=0')<0&&!window.__ahMonoDone&&" +
+  "!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)&&(q.indexOf('intro=1')>=0||(window.pageYOffset||0)<60)){" +
+  "d.classList.add('mono-pre');setTimeout(function(){d.classList.remove('mono-pre')},8000)}}catch(e){}})()";
+
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
+        <script dangerouslySetInnerHTML={{ __html: MONO_PRE }} />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" />

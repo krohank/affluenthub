@@ -942,3 +942,28 @@ html.lenis,html.lenis body{height:auto}
 .cons-t2 .wood-btn{margin-top:34px}
 .cap-links{gap:12px 16px}
 .svc-actions{margin-top:26px}
+
+/* ---------- intro film: the golden AFFLUENT HUB monolith, flown through into the jungle ---------- */
+html.mono-pre #main{opacity:0}
+#main{transition:opacity .7s ease}
+.mono{position:relative;height:calc(var(--vh) * 5.2);background:#14241c;--mt:1;--mc:1;--mf:0;--ms:1}
+.mono-pin{position:sticky;top:0;height:var(--vh);min-height:560px;overflow:hidden;background:#14241c}
+.mono-cv{position:absolute;inset:0;width:100%;height:100%;display:block}
+.mono-shade{position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 90% at 50% 45%,transparent 55%,rgba(3,6,4,.5) 100%),linear-gradient(to top,rgba(4,8,5,.62),transparent 34%)}
+.mono-dark{position:absolute;inset:0;background:#050806;opacity:var(--mf);pointer-events:none}
+.mono-copy{position:absolute;left:0;right:0;bottom:clamp(104px,13vh,132px);padding:0 var(--g);text-align:center;opacity:var(--mt);transform:translateY(calc((1 - var(--mt)) * -22px));pointer-events:none}
+.mono-line{margin:0;font-style:italic;font-weight:330;font-size:clamp(28px,3.5vw,56px);line-height:1.1;letter-spacing:-.012em;color:var(--gold2);text-shadow:0 2px 34px rgba(0,0,0,.7)}
+.mono-sub{margin:12px 0 0;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--mute);text-shadow:0 1px 18px rgba(0,0,0,.8)}
+.mono-cue{position:absolute;left:50%;bottom:clamp(24px,5vh,46px);transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;opacity:var(--mc);pointer-events:none;font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--dim);white-space:nowrap}
+.mono-cue i{display:block;width:1px;height:30px;background:linear-gradient(var(--gold),transparent);animation:monocue 2.1s ease-in-out infinite;transform-origin:top}
+@keyframes monocue{0%{transform:scaleY(0);opacity:0}35%{opacity:1}70%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:0}}
+.jg .wood-btn.mono-skip{position:absolute;left:var(--g);bottom:clamp(24px,5vh,46px);opacity:var(--ms);z-index:3}
+.mono + .hero{margin-top:calc(var(--vh) * -.45)}
+@media (max-width:860px){
+  .mono{height:calc(var(--vh) * 4.6)}
+  .mono-copy{bottom:clamp(110px,19vh,170px)}
+  .mono-sub{font-size:10.5px;letter-spacing:.22em}
+  .jg .wood-btn.mono-skip{right:auto;left:50%;transform:translateX(-50%);bottom:auto;top:calc(env(safe-area-inset-top,0px) + 74px)}
+  .mono-cue{bottom:clamp(20px,4vh,34px)}
+}
+@media (prefers-reduced-motion:reduce){.mono-cue i{animation:none}}
