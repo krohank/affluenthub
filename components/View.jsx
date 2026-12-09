@@ -1766,7 +1766,7 @@ export default function View({ v }) {
                   {"What we collect"}
                 </h2>
                 <p>
-                  {"Details you send us through the contact form, by phone, WhatsApp or email: your name, phone number, email address, company and project details. Contact-form submissions are passed to our inbox through FormSubmit (formsubmit.co), a form-to-email service."}
+                  {`Details you send us through the contact form, by phone, WhatsApp or email: your name, phone number, email address, company and project details. Contact-form submissions are passed to our inbox through ${$s(v?.relayName)}, a form-to-email service.`}
                 </p>
                 {" "}
                 <h2>

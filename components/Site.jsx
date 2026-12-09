@@ -11,6 +11,9 @@ var WA_NUMBER = '918779777421';
    Afterwards you can swap MAIL_TO in FORM_URL for the random alias FormSubmit gives you, so the address stays out of the page code. */
 var MAIL_TO = 'connect@afluenthub.com';
 var FORM_URL = 'https://formsubmit.co/ajax/' + MAIL_TO;
+/* Branded "New Contact Submission" email: paste the Google Apps Script web-app URL (ends in /exec) here.
+   Setup is in contact-email/README.md. While this is empty the form falls back to FormSubmit above. */
+var MAIL_SCRIPT = '';
 function mailTo(subject, body) { return 'mailto:' + MAIL_TO + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body); }
 function waTo(text) { return 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(text); }
 function seqKill(Q) {
@@ -1860,9 +1863,9 @@ export default class Site extends React.Component {
     body.service = svcT || 'Not specified';
     body.budget = g('budget') || 'Not specified';
     if (g('message')) body.message = g('message');
-    body._subject = 'New strategy call request: ' + g('name');
-    body._template = 'table';
-    body._captcha = 'false';
+    try { body.page = location.href; } catch (err) {}
+    var viaScript = !!MAIL_SCRIPT;
+    if (!viaScript) { body._subject = 'New Contact Submission from ' + g('name'); body._template = 'table'; body._captcha = 'false'; }
     var done = false, ctl = typeof AbortController !== 'undefined' ? new AbortController() : null;
     var tm = setTimeout(function () { if (ctl) ctl.abort(); }, 15000);
     function fin(ok) {
@@ -1873,8 +1876,9 @@ export default class Site extends React.Component {
     }
     this.setState({ sending: true });
     try {
-      fetch(FORM_URL, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(body), signal: ctl ? ctl.signal : undefined })
-        .then(function (r) { return r.json().then(function (j) { return !!(r.ok && j && String(j.success) === 'true'); }, function () { return false; }); })
+      /* the Apps Script takes text/plain (no CORS preflight) and answers {ok:true}; FormSubmit takes JSON and answers {success:"true"} */
+      fetch(viaScript ? MAIL_SCRIPT : FORM_URL, { method: 'POST', headers: viaScript ? { 'Content-Type': 'text/plain;charset=utf-8' } : { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(body), signal: ctl ? ctl.signal : undefined })
+        .then(function (r) { return r.json().then(function (j) { return !!(r.ok && j && (viaScript ? j.ok === true : String(j.success) === 'true')); }, function () { return false; }); })
         .then(fin, function () { fin(false); });
     } catch (err) { fin(false); }
   }
@@ -2068,6 +2072,7 @@ export default class Site extends React.Component {
       menuCls: 'menu' + (S.menuOpen ? ' open' : ''),
       menuLabel: S.menuOpen ? 'Close menu' : 'Open menu',
       menuExp: S.menuOpen ? 'true' : 'false',
+      relayName: MAIL_SCRIPT ? 'Google Apps Script (a Google service)' : 'FormSubmit (formsubmit.co)',
       isHome: route === 'home',
       isServices: route === 'services',
       isWork: route === 'work',
