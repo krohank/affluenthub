@@ -116,7 +116,7 @@ export default class Site extends React.Component {
 
       CUB: {"n": 40, "cols": 8, "rows": 5, "w": 380, "h": 247, "ar": 1.5385, "crop": [0.1892, 0.0065, 1.0, 0.9489]},
 
-      SEQ: {"lionD": {"n": 97, "w": 1280, "h": 720, "cols": 3, "rows": 3, "ids": ["/assets/frames/lionD_00.webp", "/assets/frames/lionD_01.webp", "/assets/frames/lionD_02.webp", "/assets/frames/lionD_03.webp", "/assets/frames/lionD_04.webp", "/assets/frames/lionD_05.webp", "/assets/frames/lionD_06.webp", "/assets/frames/lionD_07.webp", "/assets/frames/lionD_08.webp", "/assets/frames/lionD_09.webp", "/assets/frames/lionD_10.webp"]}, "lionM": {"n": 97, "w": 432, "h": 768, "cols": 3, "rows": 3, "ids": ["/assets/frames/lionM_00.webp", "/assets/frames/lionM_01.webp", "/assets/frames/lionM_02.webp", "/assets/frames/lionM_03.webp", "/assets/frames/lionM_04.webp", "/assets/frames/lionM_05.webp", "/assets/frames/lionM_06.webp", "/assets/frames/lionM_07.webp", "/assets/frames/lionM_08.webp", "/assets/frames/lionM_09.webp", "/assets/frames/lionM_10.webp"]}, "valD": {"n": 54, "w": 1280, "h": 720, "cols": 3, "rows": 3, "ids": ["/assets/frames/valD_00.webp", "/assets/frames/valD_01.webp", "/assets/frames/valD_02.webp", "/assets/frames/valD_03.webp", "/assets/frames/valD_04.webp", "/assets/frames/valD_05.webp"]}, "valM": {"n": 54, "w": 432, "h": 768, "cols": 3, "rows": 3, "ids": ["/assets/frames/valM_00.webp", "/assets/frames/valM_01.webp", "/assets/frames/valM_02.webp", "/assets/frames/valM_03.webp", "/assets/frames/valM_04.webp", "/assets/frames/valM_05.webp"]}, "c_crocD": {"n": 54, "w": 1280, "h": 720, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_crocD_00.webp", "/assets/frames/c_crocD_01.webp", "/assets/frames/c_crocD_02.webp", "/assets/frames/c_crocD_03.webp", "/assets/frames/c_crocD_04.webp", "/assets/frames/c_crocD_05.webp"]}, "c_crocM": {"n": 54, "w": 432, "h": 768, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_crocM_00.webp", "/assets/frames/c_crocM_01.webp", "/assets/frames/c_crocM_02.webp", "/assets/frames/c_crocM_03.webp", "/assets/frames/c_crocM_04.webp", "/assets/frames/c_crocM_05.webp"]}, "c_deerD": {"n": 56, "w": 1280, "h": 720, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_deerD_00.webp?v=5", "/assets/frames/c_deerD_01.webp?v=5", "/assets/frames/c_deerD_02.webp?v=5", "/assets/frames/c_deerD_03.webp?v=5", "/assets/frames/c_deerD_04.webp?v=5", "/assets/frames/c_deerD_05.webp?v=5", "/assets/frames/c_deerD_06.webp?v=5"], "ci": 0.168}, "c_deerM": {"n": 56, "w": 432, "h": 768, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_deerM_00.webp?v=5", "/assets/frames/c_deerM_01.webp?v=5", "/assets/frames/c_deerM_02.webp?v=5", "/assets/frames/c_deerM_03.webp?v=5", "/assets/frames/c_deerM_04.webp?v=5", "/assets/frames/c_deerM_05.webp?v=5", "/assets/frames/c_deerM_06.webp?v=5"], "ci": 0.168}, "c_eagleD": {"n": 74, "w": 1280, "h": 720, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_eagleD_00.webp?v=5", "/assets/frames/c_eagleD_01.webp?v=5", "/assets/frames/c_eagleD_02.webp?v=5", "/assets/frames/c_eagleD_03.webp?v=5", "/assets/frames/c_eagleD_04.webp?v=5", "/assets/frames/c_eagleD_05.webp?v=5", "/assets/frames/c_eagleD_06.webp?v=5", "/assets/frames/c_eagleD_07.webp?v=5", "/assets/frames/c_eagleD_08.webp?v=5"], "ci": 0.334}, "c_eagleM": {"n": 74, "w": 432, "h": 768, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_eagleM_00.webp?v=5", "/assets/frames/c_eagleM_01.webp?v=5", "/assets/frames/c_eagleM_02.webp?v=5", "/assets/frames/c_eagleM_03.webp?v=5", "/assets/frames/c_eagleM_04.webp?v=5", "/assets/frames/c_eagleM_05.webp?v=5", "/assets/frames/c_eagleM_06.webp?v=5", "/assets/frames/c_eagleM_07.webp?v=5", "/assets/frames/c_eagleM_08.webp?v=5"], "ci": 0.334}, "c_elephantD": {"n": 54, "w": 1280, "h": 720, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_elephantD_00.webp?v=5", "/assets/frames/c_elephantD_01.webp?v=5", "/assets/frames/c_elephantD_02.webp?v=5", "/assets/frames/c_elephantD_03.webp?v=5", "/assets/frames/c_elephantD_04.webp?v=5", "/assets/frames/c_elephantD_05.webp?v=5"]}, "c_elephantM": {"n": 54, "w": 432, "h": 768, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_elephantM_00.webp?v=5", "/assets/frames/c_elephantM_01.webp?v=5", "/assets/frames/c_elephantM_02.webp?v=5", "/assets/frames/c_elephantM_03.webp?v=5", "/assets/frames/c_elephantM_04.webp?v=5", "/assets/frames/c_elephantM_05.webp?v=5"]}, "c_foxD": {"n": 66, "w": 1280, "h": 720, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_foxD_00.webp?v=5", "/assets/frames/c_foxD_01.webp?v=5", "/assets/frames/c_foxD_02.webp?v=5", "/assets/frames/c_foxD_03.webp?v=5", "/assets/frames/c_foxD_04.webp?v=5", "/assets/frames/c_foxD_05.webp?v=5", "/assets/frames/c_foxD_06.webp?v=5", "/assets/frames/c_foxD_07.webp?v=5"], "ci": 0.323}, "c_foxM": {"n": 66, "w": 432, "h": 768, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_foxM_00.webp?v=5", "/assets/frames/c_foxM_01.webp?v=5", "/assets/frames/c_foxM_02.webp?v=5", "/assets/frames/c_foxM_03.webp?v=5", "/assets/frames/c_foxM_04.webp?v=5", "/assets/frames/c_foxM_05.webp?v=5", "/assets/frames/c_foxM_06.webp?v=5", "/assets/frames/c_foxM_07.webp?v=5"], "ci": 0.323}, "c_lionD": {"n": 64, "w": 1280, "h": 720, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_lionD_00.webp?v=5", "/assets/frames/c_lionD_01.webp?v=5", "/assets/frames/c_lionD_02.webp?v=5", "/assets/frames/c_lionD_03.webp?v=5", "/assets/frames/c_lionD_04.webp?v=5", "/assets/frames/c_lionD_05.webp?v=5", "/assets/frames/c_lionD_06.webp?v=5", "/assets/frames/c_lionD_07.webp?v=5"], "ci": 0.28}, "c_lionM": {"n": 64, "w": 432, "h": 768, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_lionM_00.webp?v=5", "/assets/frames/c_lionM_01.webp?v=5", "/assets/frames/c_lionM_02.webp?v=5", "/assets/frames/c_lionM_03.webp?v=5", "/assets/frames/c_lionM_04.webp?v=5", "/assets/frames/c_lionM_05.webp?v=5", "/assets/frames/c_lionM_06.webp?v=5", "/assets/frames/c_lionM_07.webp?v=5"], "ci": 0.28}, "c_monkeysD": {"n": 54, "w": 1280, "h": 720, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_monkeysD_00.webp?v=5", "/assets/frames/c_monkeysD_01.webp?v=5", "/assets/frames/c_monkeysD_02.webp?v=5", "/assets/frames/c_monkeysD_03.webp?v=5", "/assets/frames/c_monkeysD_04.webp?v=5", "/assets/frames/c_monkeysD_05.webp?v=5"]}, "c_monkeysM": {"n": 54, "w": 432, "h": 768, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_monkeysM_00.webp?v=5", "/assets/frames/c_monkeysM_01.webp?v=5", "/assets/frames/c_monkeysM_02.webp?v=5", "/assets/frames/c_monkeysM_03.webp?v=5", "/assets/frames/c_monkeysM_04.webp?v=5", "/assets/frames/c_monkeysM_05.webp?v=5"]}, "c_owlD": {"n": 74, "w": 1280, "h": 720, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_owlD_00.webp?v=5", "/assets/frames/c_owlD_01.webp?v=5", "/assets/frames/c_owlD_02.webp?v=5", "/assets/frames/c_owlD_03.webp?v=5", "/assets/frames/c_owlD_04.webp?v=5", "/assets/frames/c_owlD_05.webp?v=5", "/assets/frames/c_owlD_06.webp?v=5", "/assets/frames/c_owlD_07.webp?v=5", "/assets/frames/c_owlD_08.webp?v=5"], "ci": 0.345}, "c_owlM": {"n": 74, "w": 432, "h": 768, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_owlM_00.webp?v=5", "/assets/frames/c_owlM_01.webp?v=5", "/assets/frames/c_owlM_02.webp?v=5", "/assets/frames/c_owlM_03.webp?v=5", "/assets/frames/c_owlM_04.webp?v=5", "/assets/frames/c_owlM_05.webp?v=5", "/assets/frames/c_owlM_06.webp?v=5", "/assets/frames/c_owlM_07.webp?v=5", "/assets/frames/c_owlM_08.webp?v=5"], "ci": 0.345}, "c_peacockD": {"n": 76, "w": 1280, "h": 720, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_peacockD_00.webp?v=5", "/assets/frames/c_peacockD_01.webp?v=5", "/assets/frames/c_peacockD_02.webp?v=5", "/assets/frames/c_peacockD_03.webp?v=5", "/assets/frames/c_peacockD_04.webp?v=5", "/assets/frames/c_peacockD_05.webp?v=5", "/assets/frames/c_peacockD_06.webp?v=5", "/assets/frames/c_peacockD_07.webp?v=5", "/assets/frames/c_peacockD_08.webp?v=5"], "ci": 0.168}, "c_peacockM": {"n": 76, "w": 432, "h": 768, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_peacockM_00.webp?v=5", "/assets/frames/c_peacockM_01.webp?v=5", "/assets/frames/c_peacockM_02.webp?v=5", "/assets/frames/c_peacockM_03.webp?v=5", "/assets/frames/c_peacockM_04.webp?v=5", "/assets/frames/c_peacockM_05.webp?v=5", "/assets/frames/c_peacockM_06.webp?v=5", "/assets/frames/c_peacockM_07.webp?v=5", "/assets/frames/c_peacockM_08.webp?v=5"], "ci": 0.168}, "c_tigerD": {"n": 63, "w": 1280, "h": 720, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_tigerD_00.webp?v=5", "/assets/frames/c_tigerD_01.webp?v=5", "/assets/frames/c_tigerD_02.webp?v=5", "/assets/frames/c_tigerD_03.webp?v=5", "/assets/frames/c_tigerD_04.webp?v=5", "/assets/frames/c_tigerD_05.webp?v=5", "/assets/frames/c_tigerD_06.webp?v=5"], "ci": 0.135}, "c_tigerM": {"n": 63, "w": 432, "h": 768, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_tigerM_00.webp?v=5", "/assets/frames/c_tigerM_01.webp?v=5", "/assets/frames/c_tigerM_02.webp?v=5", "/assets/frames/c_tigerM_03.webp?v=5", "/assets/frames/c_tigerM_04.webp?v=5", "/assets/frames/c_tigerM_05.webp?v=5", "/assets/frames/c_tigerM_06.webp?v=5"], "ci": 0.135}},
+      SEQ: {"lionD": {"n": 97, "w": 1280, "h": 720, "cols": 3, "rows": 3, "ids": ["/assets/frames/lionD_00.webp", "/assets/frames/lionD_01.webp", "/assets/frames/lionD_02.webp", "/assets/frames/lionD_03.webp", "/assets/frames/lionD_04.webp", "/assets/frames/lionD_05.webp", "/assets/frames/lionD_06.webp", "/assets/frames/lionD_07.webp", "/assets/frames/lionD_08.webp", "/assets/frames/lionD_09.webp", "/assets/frames/lionD_10.webp"]}, "lionM": {"n": 97, "w": 432, "h": 768, "cols": 3, "rows": 3, "ids": ["/assets/frames/lionM_00.webp", "/assets/frames/lionM_01.webp", "/assets/frames/lionM_02.webp", "/assets/frames/lionM_03.webp", "/assets/frames/lionM_04.webp", "/assets/frames/lionM_05.webp", "/assets/frames/lionM_06.webp", "/assets/frames/lionM_07.webp", "/assets/frames/lionM_08.webp", "/assets/frames/lionM_09.webp", "/assets/frames/lionM_10.webp"]}, "valD": {"n": 54, "w": 1280, "h": 720, "cols": 3, "rows": 3, "ids": ["/assets/frames/valD_00.webp", "/assets/frames/valD_01.webp", "/assets/frames/valD_02.webp", "/assets/frames/valD_03.webp", "/assets/frames/valD_04.webp", "/assets/frames/valD_05.webp"]}, "valM": {"n": 54, "w": 432, "h": 768, "cols": 3, "rows": 3, "ids": ["/assets/frames/valM_00.webp", "/assets/frames/valM_01.webp", "/assets/frames/valM_02.webp", "/assets/frames/valM_03.webp", "/assets/frames/valM_04.webp", "/assets/frames/valM_05.webp"]}, "c_crocD": {"n": 54, "w": 1280, "h": 720, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_crocD_00.webp", "/assets/frames/c_crocD_01.webp", "/assets/frames/c_crocD_02.webp", "/assets/frames/c_crocD_03.webp", "/assets/frames/c_crocD_04.webp", "/assets/frames/c_crocD_05.webp"]}, "c_crocM": {"n": 54, "w": 432, "h": 768, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_crocM_00.webp", "/assets/frames/c_crocM_01.webp", "/assets/frames/c_crocM_02.webp", "/assets/frames/c_crocM_03.webp", "/assets/frames/c_crocM_04.webp", "/assets/frames/c_crocM_05.webp"]}, "c_deerD": {"n": 56, "w": 1280, "h": 720, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_deerD_00.webp?v=5", "/assets/frames/c_deerD_01.webp?v=5", "/assets/frames/c_deerD_02.webp?v=5", "/assets/frames/c_deerD_03.webp?v=5", "/assets/frames/c_deerD_04.webp?v=5", "/assets/frames/c_deerD_05.webp?v=5", "/assets/frames/c_deerD_06.webp?v=5"], "ci": 0.168}, "c_deerM": {"n": 56, "w": 432, "h": 768, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_deerM_00.webp?v=5", "/assets/frames/c_deerM_01.webp?v=5", "/assets/frames/c_deerM_02.webp?v=5", "/assets/frames/c_deerM_03.webp?v=5", "/assets/frames/c_deerM_04.webp?v=5", "/assets/frames/c_deerM_05.webp?v=5", "/assets/frames/c_deerM_06.webp?v=5"], "ci": 0.168}, "c_eagleD": {"n": 74, "w": 1280, "h": 720, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_eagleD_00.webp?v=5", "/assets/frames/c_eagleD_01.webp?v=5", "/assets/frames/c_eagleD_02.webp?v=5", "/assets/frames/c_eagleD_03.webp?v=5", "/assets/frames/c_eagleD_04.webp?v=5", "/assets/frames/c_eagleD_05.webp?v=5", "/assets/frames/c_eagleD_06.webp?v=5", "/assets/frames/c_eagleD_07.webp?v=5", "/assets/frames/c_eagleD_08.webp?v=5"], "ci": 0.334}, "c_eagleM": {"n": 74, "w": 432, "h": 768, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_eagleM_00.webp?v=5", "/assets/frames/c_eagleM_01.webp?v=5", "/assets/frames/c_eagleM_02.webp?v=5", "/assets/frames/c_eagleM_03.webp?v=5", "/assets/frames/c_eagleM_04.webp?v=5", "/assets/frames/c_eagleM_05.webp?v=5", "/assets/frames/c_eagleM_06.webp?v=5", "/assets/frames/c_eagleM_07.webp?v=5", "/assets/frames/c_eagleM_08.webp?v=5"], "ci": 0.334}, "c_elephantD": {"n": 54, "w": 1280, "h": 720, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_elephantD_00.webp?v=5", "/assets/frames/c_elephantD_01.webp?v=5", "/assets/frames/c_elephantD_02.webp?v=5", "/assets/frames/c_elephantD_03.webp?v=5", "/assets/frames/c_elephantD_04.webp?v=5", "/assets/frames/c_elephantD_05.webp?v=5"]}, "c_elephantM": {"n": 54, "w": 432, "h": 768, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_elephantM_00.webp?v=5", "/assets/frames/c_elephantM_01.webp?v=5", "/assets/frames/c_elephantM_02.webp?v=5", "/assets/frames/c_elephantM_03.webp?v=5", "/assets/frames/c_elephantM_04.webp?v=5", "/assets/frames/c_elephantM_05.webp?v=5"]}, "c_foxD": {"n": 66, "w": 1280, "h": 720, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_foxD_00.webp?v=5", "/assets/frames/c_foxD_01.webp?v=5", "/assets/frames/c_foxD_02.webp?v=5", "/assets/frames/c_foxD_03.webp?v=5", "/assets/frames/c_foxD_04.webp?v=5", "/assets/frames/c_foxD_05.webp?v=5", "/assets/frames/c_foxD_06.webp?v=5", "/assets/frames/c_foxD_07.webp?v=5"], "ci": 0.323}, "c_foxM": {"n": 66, "w": 432, "h": 768, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_foxM_00.webp?v=5", "/assets/frames/c_foxM_01.webp?v=5", "/assets/frames/c_foxM_02.webp?v=5", "/assets/frames/c_foxM_03.webp?v=5", "/assets/frames/c_foxM_04.webp?v=5", "/assets/frames/c_foxM_05.webp?v=5", "/assets/frames/c_foxM_06.webp?v=5", "/assets/frames/c_foxM_07.webp?v=5"], "ci": 0.323}, "c_lionD": {"n": 64, "w": 1280, "h": 720, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_lionD_00.webp?v=7", "/assets/frames/c_lionD_01.webp?v=7", "/assets/frames/c_lionD_02.webp?v=7", "/assets/frames/c_lionD_03.webp?v=7", "/assets/frames/c_lionD_04.webp?v=7", "/assets/frames/c_lionD_05.webp?v=7", "/assets/frames/c_lionD_06.webp?v=7", "/assets/frames/c_lionD_07.webp?v=7"], "ci": 0.28}, "c_lionM": {"n": 64, "w": 432, "h": 768, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_lionM_00.webp?v=7", "/assets/frames/c_lionM_01.webp?v=7", "/assets/frames/c_lionM_02.webp?v=7", "/assets/frames/c_lionM_03.webp?v=7", "/assets/frames/c_lionM_04.webp?v=7", "/assets/frames/c_lionM_05.webp?v=7", "/assets/frames/c_lionM_06.webp?v=7", "/assets/frames/c_lionM_07.webp?v=7"], "ci": 0.28}, "c_monkeysD": {"n": 54, "w": 1280, "h": 720, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_monkeysD_00.webp?v=5", "/assets/frames/c_monkeysD_01.webp?v=5", "/assets/frames/c_monkeysD_02.webp?v=5", "/assets/frames/c_monkeysD_03.webp?v=5", "/assets/frames/c_monkeysD_04.webp?v=5", "/assets/frames/c_monkeysD_05.webp?v=5"]}, "c_monkeysM": {"n": 54, "w": 432, "h": 768, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_monkeysM_00.webp?v=5", "/assets/frames/c_monkeysM_01.webp?v=5", "/assets/frames/c_monkeysM_02.webp?v=5", "/assets/frames/c_monkeysM_03.webp?v=5", "/assets/frames/c_monkeysM_04.webp?v=5", "/assets/frames/c_monkeysM_05.webp?v=5"]}, "c_owlD": {"n": 74, "w": 1280, "h": 720, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_owlD_00.webp?v=5", "/assets/frames/c_owlD_01.webp?v=5", "/assets/frames/c_owlD_02.webp?v=5", "/assets/frames/c_owlD_03.webp?v=5", "/assets/frames/c_owlD_04.webp?v=5", "/assets/frames/c_owlD_05.webp?v=5", "/assets/frames/c_owlD_06.webp?v=5", "/assets/frames/c_owlD_07.webp?v=5", "/assets/frames/c_owlD_08.webp?v=5"], "ci": 0.345}, "c_owlM": {"n": 74, "w": 432, "h": 768, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_owlM_00.webp?v=5", "/assets/frames/c_owlM_01.webp?v=5", "/assets/frames/c_owlM_02.webp?v=5", "/assets/frames/c_owlM_03.webp?v=5", "/assets/frames/c_owlM_04.webp?v=5", "/assets/frames/c_owlM_05.webp?v=5", "/assets/frames/c_owlM_06.webp?v=5", "/assets/frames/c_owlM_07.webp?v=5", "/assets/frames/c_owlM_08.webp?v=5"], "ci": 0.345}, "c_peacockD": {"n": 76, "w": 1280, "h": 720, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_peacockD_00.webp?v=5", "/assets/frames/c_peacockD_01.webp?v=5", "/assets/frames/c_peacockD_02.webp?v=5", "/assets/frames/c_peacockD_03.webp?v=5", "/assets/frames/c_peacockD_04.webp?v=5", "/assets/frames/c_peacockD_05.webp?v=5", "/assets/frames/c_peacockD_06.webp?v=5", "/assets/frames/c_peacockD_07.webp?v=5", "/assets/frames/c_peacockD_08.webp?v=5"], "ci": 0.168}, "c_peacockM": {"n": 76, "w": 432, "h": 768, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_peacockM_00.webp?v=5", "/assets/frames/c_peacockM_01.webp?v=5", "/assets/frames/c_peacockM_02.webp?v=5", "/assets/frames/c_peacockM_03.webp?v=5", "/assets/frames/c_peacockM_04.webp?v=5", "/assets/frames/c_peacockM_05.webp?v=5", "/assets/frames/c_peacockM_06.webp?v=5", "/assets/frames/c_peacockM_07.webp?v=5", "/assets/frames/c_peacockM_08.webp?v=5"], "ci": 0.168}, "c_tigerD": {"n": 63, "w": 1280, "h": 720, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_tigerD_00.webp?v=5", "/assets/frames/c_tigerD_01.webp?v=5", "/assets/frames/c_tigerD_02.webp?v=5", "/assets/frames/c_tigerD_03.webp?v=5", "/assets/frames/c_tigerD_04.webp?v=5", "/assets/frames/c_tigerD_05.webp?v=5", "/assets/frames/c_tigerD_06.webp?v=5"], "ci": 0.135}, "c_tigerM": {"n": 63, "w": 432, "h": 768, "cols": 3, "rows": 3, "ids": ["/assets/frames/c_tigerM_00.webp?v=5", "/assets/frames/c_tigerM_01.webp?v=5", "/assets/frames/c_tigerM_02.webp?v=5", "/assets/frames/c_tigerM_03.webp?v=5", "/assets/frames/c_tigerM_04.webp?v=5", "/assets/frames/c_tigerM_05.webp?v=5", "/assets/frames/c_tigerM_06.webp?v=5"], "ci": 0.135}},
 
       CH: {"lion": {"cap": "l", "top": 1}, "eagle": {"cap": "l", "wtop": 1}, "fox": {"cap": "l"}, "peacock": {"cap": "l"}, "elephant": {"cap": "l", "top": 1, "wtop": 1}, "monkeys": {"cap": "l", "top": 1}, "deer": {"cap": "l", "top": 1}, "tiger": {"cap": "l", "top": 1, "narrow": 1}, "owl": {"cap": "l"}, "croc": {"cap": "l"}},
 
@@ -126,7 +126,7 @@ export default class Site extends React.Component {
 
       /* the little ones from the hero-next site, each with the sign it carries */
       KIDS: {
-        lion: { baked: true, still: '/assets/kids/lion-still.webp?v=3', src: '/assets/kids/kid-cub.webp', w: 310, h: 560, alt: 'A lion cub carrying a wooden sign that reads Save the forest, it’s my home.' },
+        lion: { baked: true, still: '/assets/kids/lion-still.webp?v=5', src: '/assets/kids/kid-cub.webp', w: 310, h: 560, alt: 'A lion cub carrying a wooden sign that reads Save the forest, it’s my home.' },
         eagle: { baked: true, still: '/assets/kids/eagle-still.webp?v=3', src: '/assets/kids/kid-eaglet.webp', w: 640, h: 433, alt: 'An eaglet carrying a wooden sign that reads Trees give us oxygen. Protect them.' },
         elephant: { baked: true, still: '/assets/kids/elephant-still.webp?v=3', src: '/assets/kids/kid-calf.webp', w: 337, h: 560, alt: 'An elephant calf carrying a wooden sign that reads Trees give us oxygen and clean air.' },
         croc: { src: '/assets/kids/kid-croc.webp', w: 640, h: 376, alt: 'A baby crocodile carrying a wooden sign that reads Amazon: the lungs of the Earth.' },
@@ -316,7 +316,10 @@ export default class Site extends React.Component {
     if (beat) { e.preventDefault(); this.gotoBeat(parseInt(beat, 10)); return; }
     var go = a.getAttribute('data-go');
     var href = a.getAttribute('href') || '';
-    if (go) { e.preventDefault(); this.setMenu(false); this.scrollToId(go); return; }
+    if (go) {
+      e.preventDefault(); this.setMenu(false);
+      this.scrollToId(go); return;
+    }
     if (a.target === '_blank' || a.hasAttribute('download')) return;
     if (href.indexOf('#/') === 0) href = href.slice(1);
     if (href.charAt(0) === '/' && href.charAt(1) !== '/' && href.indexOf('/assets/') !== 0) { e.preventDefault(); this.setMenu(false); this.navigate(href); }
@@ -425,8 +428,13 @@ export default class Site extends React.Component {
   }
 
   /* scroll distance over which the walk-through dissolves into the hero (the hero holds its first frame) */
+  /* scroll distance over which the intro film cross-fades into the hero (matches .mono + .hero in globals.css) */
+  monoFade() { return Math.round((this.state.vh || 900) * 0.6); }
+
   walkHold() {
     if (typeof document === 'undefined') return 0;
+    var mo = document.getElementById('intro');
+    if (mo && this.el.hero && mo.nextElementSibling === this.el.hero) return this.monoFade();   /* the hero holds its first frame while the intro fades into it */
     var w = document.getElementById('walk');
     return w && w.classList.contains('walk-on') && this.el.hero && w.nextElementSibling === this.el.hero ? this.state.vh : 0;
   }
@@ -734,9 +742,9 @@ export default class Site extends React.Component {
     var v = (y - (this.prevY == null ? y : this.prevY)) / Math.max(dt, 0.001);
     this.prevY = y;
     this.svel = this.svel * 0.86 + v * 0.14;
-    if (this.state.heroStage >= 1 && this.hiRamp < 1) {
+    if (this.state.heroStage >= 1 && this.hiRamp < 1 && !this.hiWait) {
       if (!this.hiT0) this.hiT0 = now;
-      this.hiRamp = Math.min(1, (now - this.hiT0) / 1600);   /* wall-clock, so a slow first frame cannot stretch it */
+      this.hiRamp = Math.min(1, (now - this.hiT0) / 2400);   /* wall-clock, so a slow first frame cannot stretch it */
       this.dirty = true; more = true;
     }
     if (y !== this.lastY || this.dirty) { this.frame(y); this.dirty = false; }
@@ -832,7 +840,10 @@ export default class Site extends React.Component {
     // intro film
     if (E.mono && this.film) {
       var mr = E.mono.getBoundingClientRect();
-      var mp = clamp(-mr.top / Math.max(1, mr.height - vh));
+      /* the visitor scrolls the film; its last stretch cross-fades straight into the lion hero (pinned underneath),
+         so the page comes to rest on the hero with no dark gap */
+      var mfade = this.monoFade(), mend = Math.max(1, mr.height - vh - mfade), mpx = -mr.top;
+      var mp = clamp(mpx / mend);
       var near = mr.bottom > -vh * 0.6 && mr.top < vh * 1.2;
       this.film.setVisible(near);
       if (near) {
@@ -842,8 +853,9 @@ export default class Site extends React.Component {
       }
       this.put(E.mono, '--mt', (1 - ss(0.0, 0.05, mp)).toFixed(3));        /* headline */
       this.put(E.mono, '--mc', (1 - ss(0, 0.04, mp)).toFixed(3));            /* scroll cue */
-      this.put(E.mono, '--mf', ss(0.78, 0.97, mp).toFixed(3));              /* dissolve to the dark the hero opens from */
-      this.put(E.mono, '--ms', (1 - ss(0.9, 0.99, mp)).toFixed(3));          /* skip button */
+      this.put(E.mono, '--mf', '0');
+      this.put(E.mono, '--mo', (1 - ss(mend, mend + mfade, mpx)).toFixed(3));   /* cross-fade into the hero */
+      this.put(E.mono, '--ms', (1 - ss(0.85, 0.98, mp)).toFixed(3));          /* skip button */
     }
 
     // hero
@@ -851,14 +863,21 @@ export default class Site extends React.Component {
       var hr = E.hero.getBoundingClientRect();
       var hold = this.walkHold();
       var hs = clamp((-hr.top - hold) / Math.max(1, hr.height - vh - hold));
-      if (this.heroPending && hr.top < vh * 0.4) {
+      /* after the intro, the headline waits until the film has fully faded and the visitor is on the lion,
+         then builds in (kicker, each headline line, the rest); scrolling back into the intro rewinds it so it plays again */
+      var landed = hold ? -hr.top >= hold * 0.94 : hr.top < vh * 0.4;
+      if (hold) {
+        if (!landed) { this.hiWait = true; if (-hr.top < hold * 0.5 && this.hiRamp > 0) { this.hiRamp = 0; this.hiT0 = 0; } }
+        else if (this.hiWait) { this.hiWait = false; this.hiT0 = 0; this.kick(); }
+      } else this.hiWait = false;
+      if (this.heroPending && landed) {
         this.heroPending = false;
         this.ht1 = setTimeout(function () { self.heroTo(1); }, 120);
         this.ht2 = setTimeout(function () { self.heroTo(2); }, 1150);
       }
       this.heroVP = clamp((hs - 0.02) / 0.52);
       /* the headline arrives with the lion (not on a timer) and stays while it walks, then leaves as the lion starts to speak */
-      var tp = -hr.top / vh;
+      var tp = (-hr.top - hold) / vh;
       var hi = Math.max(ss(0.02, 0.62, tp), ss(0, 1, this.hiRamp));   /* in on load, and still scroll-driven if the person is already scrolled */
       var hc = hi * (1 - ss(0.36, 0.47, hs));
       this.put(E.hero, '--hi', hi.toFixed(3));
@@ -1117,11 +1136,57 @@ export default class Site extends React.Component {
     if (fitTop && ca < fra * 0.94) {
       // tall phone screen: show the whole frame width, near the top, and let the caption sit below
       dh = Math.round(W / fra); dy = Math.round(Math.max(0, Math.min(H - dh, H * 0.09)));
+    } else if (ca > fra * 1.03) {
+      // wide screen: never crop heads, wings or signs off. Show the whole picture, fitted to the height above the
+      // bottom bar and aligned right (the caption sits on the left), over a soft blurred fill of the same scene.
+      return this.seqBlitWide(ctx, d, fa, fb, t, W, H, alpha);
     } else if (ca > fra) { sh = d.w / ca; oy = (d.h - sh) / 2; } else { sw = d.h * ca; ox = (d.w - sw) / 2; }
     ctx.imageSmoothingQuality = 'high';
     ctx.globalAlpha = alpha;
     ctx.drawImage(fa.img, fa.sx + ox, fa.sy + oy, sw, sh, dx, dy, dw, dh);
     if (fb) { ctx.globalAlpha = alpha * t; ctx.drawImage(fb.img, fb.sx + ox, fb.sy + oy, sw, sh, dx, dy, dw, dh); }
+    ctx.globalAlpha = 1;
+    return true;
+  }
+
+  seqBlitWide(ctx, d, fa, fb, t, W, H, alpha) {
+    var fra = d.w / d.h;
+    var ah = Math.max(2, H - Math.round(H * 0.07));          /* area above the bottom bar (.film .lbox, 7% of the height) */
+    var dw = Math.min(W, Math.round(ah * fra)), dh = Math.round(dw / fra), dx = W - dw;
+    // soft fill: the frame squeezed into a tiny canvas and stretched back up is a cheap, smooth blur
+    var B = this._wideBg || (this._wideBg = document.createElement('canvas'));
+    if (B.width !== 64) { B.width = 64; B.height = 36; }
+    var bx = B.getContext('2d');
+    bx.imageSmoothingEnabled = true; bx.imageSmoothingQuality = 'high';
+    bx.globalAlpha = 1;
+    bx.drawImage(fa.img, fa.sx, fa.sy, d.w, d.h, 0, 0, 64, 36);
+    var ca = W / H, bh = 64 / ca;
+    ctx.imageSmoothingEnabled = true; ctx.imageSmoothingQuality = 'high';
+    ctx.globalAlpha = alpha;
+    ctx.drawImage(B, 0, Math.max(0, (36 - bh) / 2), 64, Math.min(36, bh), 0, 0, W, H);
+    ctx.fillStyle = 'rgba(0,0,0,' + (0.28 * alpha).toFixed(3) + ')';
+    ctx.fillRect(0, 0, W, H);
+    // the sharp picture, with its left edge faded into the fill so there is no seam
+    var F = this._wideFg || (this._wideFg = document.createElement('canvas'));
+    if (F.width !== dw || F.height !== dh) { F.width = dw; F.height = dh; }
+    var fx = F.getContext('2d');
+    fx.globalCompositeOperation = 'source-over';
+    fx.globalAlpha = 1;
+    fx.clearRect(0, 0, dw, dh);
+    fx.imageSmoothingQuality = 'high';
+    fx.drawImage(fa.img, fa.sx, fa.sy, d.w, d.h, 0, 0, dw, dh);
+    if (fb) { fx.globalAlpha = t; fx.drawImage(fb.img, fb.sx, fb.sy, d.w, d.h, 0, 0, dw, dh); fx.globalAlpha = 1; }
+    if (dx > 2) {
+      var fe = Math.min(dw * 0.22, Math.max(80, dx * 0.9));
+      var g = fx.createLinearGradient(0, 0, fe, 0);
+      g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,1)');
+      fx.globalCompositeOperation = 'destination-in';
+      fx.fillStyle = g;                 /* one fill over the whole picture: the gradient stays opaque past its end */
+      fx.fillRect(0, 0, dw, dh);
+      fx.globalCompositeOperation = 'source-over';
+    }
+    ctx.globalAlpha = alpha;
+    ctx.drawImage(F, dx, 0);
     ctx.globalAlpha = 1;
     return true;
   }
@@ -1717,8 +1782,12 @@ export default class Site extends React.Component {
     var near = r.top < vh * 1.6 && r.bottom > -vh * 0.5;
     var vis = r.top < vh && r.bottom > 0;
     if (near && this.L.fvs[0] && this.L.fvs[0].tagName === 'VIDEO') this.loadV(this.L.fvs[0]);
-    this.put(F, '--io', (1 - ss(0.3, 0.75, k)).toFixed(3));
-    this.put(F, '--iy', ss(0.3, 0.75, k).toFixed(3));
+    /* "the pack": the ten cards deal in once the section pins, hold, then scatter as the first animal steps out */
+    var ie = clamp(k / 0.34), io = 1 - ss(0.46, 0.78, k);
+    this.put(F, '--ie', ie.toFixed(3));
+    this.put(F, '--io', io.toFixed(3));
+    this.put(F, '--iy', (1 - io).toFixed(3));
+    this.cls(F, 'pack-live', ie > 0.85 && io > 0.6);
     this.put(F, '--fp', clamp(k / 0.9).toFixed(3));
     var act = k < 0.8 ? 0 : Math.min(10, Math.floor(k - 0.8) + 1);
     this.filmVis = vis && r.top <= 0 && r.bottom >= vh;
@@ -2022,6 +2091,8 @@ export default class Site extends React.Component {
         kid: D.KIDS[a.key] && !D.KIDS[a.key].baked ? D.KIDS[a.key].src : '', kidAlt: D.KIDS[a.key] ? D.KIDS[a.key].alt : '',
         gridImg: (D.KIDS[a.key] && D.KIDS[a.key].still) || img(stillKey + 'M') || img(stillKey),
         contactHref: a.contactHref,
+        /* "the pack" cards that open the specialists film: index, and where the animal sits in its picture */
+        pi: i, pkx: ({ lion: '48%', eagle: '60%', fox: '72%', peacock: '52%', elephant: '55%', monkeys: '62%', deer: '60%', tiger: '62%', owl: '62%' })[a.key] || (a.tile ? a.tile.split(' ')[0] : '50%'),
         wa: waTo('Hi Affluent Hub, I would like to talk about ' + a.service.toLowerCase() + '.'),
         mail: mailTo('Enquiry about ' + a.service, 'Hi Affluent Hub, I would like to talk about ' + a.service.toLowerCase() + '.')
       };
@@ -2096,9 +2167,10 @@ export default class Site extends React.Component {
       { by: 'The Tiger · E-commerce', img: img('tigerM'), pos: '20% 55%', t: 'Working title: turning a first order into a repeat customer', p: 'Article to be written by the Affluent Hub team.' }
     ];
 
-    var navItems = [['services', 'Services'], ['work', 'Case studies'], ['about', 'About'], ['insights', 'Insights'], ['contact', 'Contact']].map(function (n) {
+    /* Home first, so there is always a way back to the start (on the home page it scrolls to the top) */
+    var navItems = [['home', 'Home'], ['services', 'Services'], ['work', 'Case studies'], ['about', 'About'], ['insights', 'Insights'], ['contact', 'Contact']].map(function (n) {
       var on = route === n[0];
-      return { href: '/' + n[0] + '/', t: n[1], cls: on ? 'on' : '', cur: on ? 'page' : 'false' };
+      return { href: n[0] === 'home' ? '/' : '/' + n[0] + '/', t: n[1], cls: on ? 'on' : '', cur: on ? 'page' : 'false' };
     });
 
     var svcOptions = [{ v: '', t: 'Choose a service' }].concat(animals.map(function (a) { return { v: a.slug, t: a.service }; })).concat([{ v: 'not-sure', t: 'Not sure yet' }]);
