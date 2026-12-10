@@ -1,6 +1,6 @@
 # Contact form email (Google Apps Script)
 
-When someone fills the contact form, `connect@afluenthub.com` gets a "New Contact Submission" email with their
+When someone fills the contact form, `affluenthub001@gmail.com` gets a "New Contact Submission" email with their
 name, email, phone, company, service, budget, goal, the page they sent it from and the time. It has Reply on
 WhatsApp and Reply by email buttons, and Reply in Gmail goes straight to the person.
 
@@ -10,7 +10,7 @@ The site is a static export with no server, so a small Google Apps Script does t
 
 1. Sign in to Google with the account that should send these emails (for example affluenthub001@gmail.com).
 2. Open https://script.google.com, click **New project**, delete the sample code and paste all of `Code.gs`.
-   Check `TO` at the top is the inbox you want (it is `connect@afluenthub.com`). Click **Save**.
+   Check `TO` at the top is the inbox you want (it is `affluenthub001@gmail.com`). Click **Save**.
 3. In the function menu above the editor choose **testSend**, click **Run**, then **Review permissions** and allow.
    The script only asks to send email as you. A sample email should reach `TO` within a minute.
 4. Click **Deploy > New deployment**, choose the gear icon > **Web app**.

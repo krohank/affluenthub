@@ -10,7 +10,7 @@ export const metadata = {
     ],
     apple: '/apple-touch-icon.png',
   },
-  description: 'Affluent Hub is an AI-powered digital marketing agency in Mumbai serving India and the Gulf: performance marketing, SEO, creative, social media, lead generation, e-commerce growth, analytics, AI automation and websites.',
+  description: 'Affluent Hub is an AI-powered digital marketing agency in Mumbai serving India and the Gulf: performance marketing, SEO, creative, social media, lead generation, real estate marketing, analytics, AI automation and websites.',
   metadataBase: new URL(SITE_URL),
   /* the card people see when the link is shared on WhatsApp, LinkedIn, Facebook or X */
   openGraph: shareFor('Affluent Hub — AI Marketing Agency for India and the Gulf', '/'),

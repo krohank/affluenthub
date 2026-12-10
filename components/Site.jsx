@@ -11,7 +11,9 @@ var WA_NUMBER = '918779777421';
    After the first real submission FormSubmit emails this address once to confirm; click Activate in that email.
    Afterwards you can swap MAIL_TO in FORM_URL for the random alias FormSubmit gives you, so the address stays out of the page code. */
 var MAIL_TO = 'connect@afluenthub.com';
-var FORM_URL = 'https://formsubmit.co/ajax/' + MAIL_TO;
+/* where contact-form messages are delivered (sent in the background; the visitor stays on the page) */
+var FORM_TO = 'affluenthub001@gmail.com';
+var FORM_URL = 'https://formsubmit.co/ajax/' + FORM_TO;
 /* Branded "New Contact Submission" email: paste the Google Apps Script web-app URL (ends in /exec) here.
    Setup is in contact-email/README.md. While this is empty the form falls back to FormSubmit above. */
 var MAIL_SCRIPT = '';
@@ -80,11 +82,11 @@ export default class Site extends React.Component {
           list: ['Lead generation', 'Landing pages', 'Lead qualification', 'Conversion funnels', 'CRM integration', 'WhatsApp lead journeys', 'Customer acquisition strategy'],
           wild: 'We do not ask for your cities or your possessions. We ask for a place to live. Leave the forests standing so our young can grow up free.',
           wildShort: 'Leave the forests standing so our young can grow up free.' },
-        { key: 'tiger', proofH: 'From scroll to checkout', proofT: 'Shopping ads, product creative and WhatsApp follow-up, built as one funnel from first click to repeat order.', slug: 'ecommerce', animal: 'The Tiger', service: 'E-commerce and D2C growth', short: 'e-commerce growth', cta: 'Explore e-commerce growth',
+        { key: 'tiger', proofH: 'From first ad to site visit', proofT: 'Launch campaigns, NRI reach across the Gulf and qualified site-visit bookings for developers, run as one funnel and tracked to the booking.', slug: 'real-estate', animal: 'The Tiger', service: 'Real estate marketing', short: 'real estate', cta: 'Explore real estate marketing',
           img: 'tiger', pos: '20% 55%', tile: '20% 55%',
           alt: 'A tiger walking through tall golden grass at the edge of the jungle',
-          msg: 'Browsers become buyers when the path to checkout is clear. We build the ads, creatives and funnels that win the first order, and the next one.',
-          list: ['D2C and e-commerce marketing', 'Shopping and catalogue ads', 'Product creatives and UGC ads', 'AI product photoshoots', 'Store conversion optimisation', 'Retention and repeat purchase', 'WhatsApp and email marketing'],
+          msg: 'A home is the biggest decision most people ever make. We find serious buyers, earn their trust early, and bring them to the site visit ready to talk.',
+          list: ['Project launch campaigns', 'Pre-launch and EOI campaigns', 'Site-visit lead generation', 'NRI and Gulf buyer campaigns', 'Walkthrough films and 3D tours', 'Channel partner marketing', 'Lead qualification and CRM follow-up'],
           wild: 'Every forest lost takes away part of our future. We are not here to harm you. Give us the space to live, and let our children inherit a world where tigers still roam.',
           wildShort: 'Let our children inherit a world where tigers still roam.' },
         { key: 'owl', proofH: 'Every rupee, every week', proofT: 'Weekly performance reviews with full budget transparency and live dashboards.', slug: 'analytics', animal: 'The Owl', service: 'Data and analytics', short: 'analytics', cta: 'Explore analytics',
@@ -98,7 +100,7 @@ export default class Site extends React.Component {
           img: 'croc', pos: '22% 62%', tile: '22% 62%',
           alt: 'A crocodile resting on a riverbank in the morning mist',
           msg: 'Your website should do more than look good. It should communicate clearly, build trust, and make the next step effortless.',
-          list: ['Website design and development', 'Landing pages', 'Conversion rate optimisation', 'E-commerce experiences', 'AI-assisted web development', 'Website performance', 'Technical integrations'],
+          list: ['Website design and development', 'Landing pages', 'Conversion rate optimisation', 'Project and property microsites', 'AI-assisted web development', 'Website performance', 'Technical integrations'],
           wild: 'Rivers, wetlands, trees, and wildlife belong to one living system. Protect one part, and you help protect the whole.',
           wildShort: 'Protect one part, and you help protect the whole.' }
       ],
@@ -159,12 +161,12 @@ export default class Site extends React.Component {
           strategy: 'Google and Meta campaigns built around high-net-worth buyers.',
           execution: 'Every lead was called and messaged on WhatsApp by our team, working alongside Luxofy’s sales desk.',
           metric: '₹30 Cr', metricT: 'Closed in a single month', outcome: 'Closed sales, not just enquiries.' },
-        { client: 'Beauty and fragrance brands', ind: 'D2C · Beauty', intro: 'Lipstick, perfume and haircare (names withheld).',
+        { client: 'Beauty and fragrance brands', ind: 'Consumer brands · Beauty', intro: 'Lipstick, perfume and haircare (names withheld).',
           challenge: 'Give every product a video ad that stops the scroll on Instagram and Meta.',
           strategy: 'Short vertical video ads, one concept per product, in AI-generated and shot-footage formats.',
           execution: 'Scripts, visuals, edit and sound made in-house by our creative team.',
           metric: '', metricT: '', outcome: 'Outcome to be confirmed by the client.' },
-        { client: 'The Berries for Birds', ind: 'D2C · Nature products', intro: 'Lifestyle and nature-led creative.',
+        { client: 'The Berries for Birds', ind: 'Consumer brands · Nature products', intro: 'Lifestyle and nature-led creative.',
           challenge: 'Make a nature-led product feel like part of everyday life on Meta.',
           strategy: 'Lifestyle and UGC-style creatives built for the Meta feed.',
           execution: 'Concepts, scripts and edits produced in-house by our creative team.',
@@ -1985,7 +1987,7 @@ export default class Site extends React.Component {
     if (g('message')) lines.push('Goal: ' + g('message'));
     var first = g('name').split(' ')[0];
     var wa = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(lines.join('\n'));
-    var mail = 'mailto:' + MAIL_TO + '?subject=' + encodeURIComponent('Strategy call request from ' + g('name')) + '&body=' + encodeURIComponent(lines.slice(1).join('\n'));
+    var mail = 'mailto:' + FORM_TO + '?subject=' + encodeURIComponent('Strategy call request from ' + g('name')) + '&body=' + encodeURIComponent(lines.slice(1).join('\n'));
     /* hidden honeypot: a person never fills it, a bot does. Show the normal thank-you and send nothing. */
     if (g('_honey')) { this.setState({ sent: true, mailOk: true, sentName: first, sentWa: wa, sentMail: mail }); return; }
     var body = { name: g('name'), phone: g('phone') };
@@ -2003,9 +2005,12 @@ export default class Site extends React.Component {
       if (done) return;
       done = true; clearTimeout(tm);
       if (self.dead) return;
-      self.setState({ sending: false, sent: true, mailOk: ok, sentName: first, sentWa: wa, sentMail: mail });
+      /* sent: thank-you on the same page. Not sent: keep the form and what was typed, show an error, let them press Send again.
+         Nothing ever opens WhatsApp or an email app. */
+      if (ok) self.setState({ sending: false, sent: true, mailOk: true, sendErr: false, sentName: first, sentWa: wa, sentMail: mail });
+      else self.setState({ sending: false, sendErr: true });
     }
-    this.setState({ sending: true });
+    this.setState({ sending: true, sendErr: false });
     try {
       /* the Apps Script takes text/plain (no CORS preflight) and answers {ok:true}; FormSubmit takes JSON and answers {success:"true"} */
       fetch(viaScript ? MAIL_SCRIPT : FORM_URL, { method: 'POST', headers: viaScript ? { 'Content-Type': 'text/plain;charset=utf-8' } : { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(body), signal: ctl ? ctl.signal : undefined })
@@ -2103,7 +2108,7 @@ export default class Site extends React.Component {
     });
 
     var trail = [
-      { id: 'top', t: 'The entrance' }, { id: 'welcome', t: 'The lion' }, { id: 'philosophy', t: 'Philosophy' }, { id: 'film', t: 'The specialists' },
+      { id: 'top', t: 'The entrance' }, { id: 'welcome', t: 'Our promise' }, { id: 'philosophy', t: 'How we work' }, { id: 'film', t: 'The specialists' },
       { id: 'approach', t: 'The ecosystem' }, { id: 'results', t: 'Results' }, { id: 'why', t: 'Why us' }, { id: 'conservation', t: 'Our planet' },
       { id: 'contact-cta', t: 'Your next move' }, { id: 'final', t: 'The future' }
     ];
@@ -2114,17 +2119,17 @@ export default class Site extends React.Component {
     }
 
     var lionLines = [
-      '“Welcome to our world.',
-      'I guard this jungle. For 150+ brands across India and the Gulf, we guard what matters most: the path from a click to a customer.',
+      'Growth you can see, not just hear about.',
+      'We don’t sell impressions or promises. We build campaigns that bring in real enquiries, and we show you exactly where every one came from.',
       'Every lead gets a call within the hour. Every rupee is visible on a live dashboard. One senior strategist owns your account, with no juniors and no handoffs.',
-      'Come. Let us show you how we lift ROAS by 35% on average within 90 days.”'
+      'Give us 90 days. On average, our clients get 35% more back from every rupee they spend on ads.'
     ].map(function (t, i) { return { t: t, i: String(i), cls: 'dl' }; });
 
     var finalWords = 'Our future is a world that grows without destroying what matters.'.split(' ').map(function (t, i) { return { t: t, i: String(i) }; });
 
     var cols = ['#7fa37a', '#c9a45c', '#a9c79a', '#8fb3a0', '#d8c08a', '#6f9a7e'];
     var streams = [
-      ['Strategy', 'The lion'], ['Creative', 'The peacock'], ['Advertising', 'The eagle'], ['Automation', 'The fox'], ['Analytics', 'The owl'], ['Conversion', 'The deer']
+      ['Strategy', 'Where to play'], ['Creative', 'What to say'], ['Advertising', 'Who sees it'], ['Automation', 'How fast we reply'], ['Analytics', 'What really worked'], ['Conversion', 'Who says yes']
     ].map(function (s, i) {
       var x = 110 + i * 196, mx = 600 + (x - 600) * 0.28, ex = 600 + (x - 600) * 0.16;
       return { t: s[0], sub: s[1], x: x, c: cols[i], dl: (i * -0.37).toFixed(2) + 's', d: 'M' + x + ' 74C' + x + ' 250 ' + mx + ' 300 ' + n2(mx) + ' 380S' + n2(ex) + ' 440 ' + n2(ex) + ' 452' };
@@ -2132,10 +2137,10 @@ export default class Site extends React.Component {
     function n2(v) { return Math.round(v * 10) / 10; }
 
     var stats = [
-      { v: '150', pre: '', to: 150, u: '+', t: 'Brands scaled across India, Dubai and beyond' },
-      { v: '₹200', pre: '₹', to: 200, u: ' Cr+', t: 'Revenue influenced by our campaigns' },
-      { v: '35', pre: '', to: 35, u: '%', t: 'Average ROAS lift within 90 days of starting' },
-      { v: '1', pre: '', to: 1, u: ' hr', t: 'The longest any new lead waits for a call from our team' }
+      { v: '150', pre: '', to: 150, u: '+', t: 'Brands that handed us their growth, from Mumbai to Dubai' },
+      { v: '₹200', pre: '₹', to: 200, u: ' Cr+', t: 'In client sales that began with one of our campaigns' },
+      { v: '35', pre: '', to: 35, u: '%', t: 'More back from every ad rupee, on average, inside 90 days' },
+      { v: '1', pre: '', to: 1, u: ' hr', t: 'The longest a new enquiry waits before we pick up the phone' }
     ].map(function (s, i) { s.d = (i * 0.08) + 's'; return s; });
 
     var cases = this.D().CASES.map(function (c, i) { return Object.assign({}, c, { hasMetric: !!c.metric, noMetric: !c.metric, d: (i * 0.1) + 's' }); });
@@ -2159,12 +2164,12 @@ export default class Site extends React.Component {
     var team = ['Founder and CEO', 'Head of Performance Marketing', 'Creative Director', 'Head of AI and Automation'].map(function (r) { return { role: r }; });
 
     var articles = [
-      { by: 'The Owl · Analytics', img: img('owlM'), pos: '72% 45%', t: 'Working title: what to track before you spend a rupee on ads', p: 'Article to be written by the Affluent Hub team.' },
-      { by: 'The Fox · AI automation', img: img('foxM'), pos: '82% 55%', t: 'Working title: answering every lead in under a minute', p: 'Article to be written by the Affluent Hub team.' },
-      { by: 'The Eagle · Performance marketing', img: img('eagleM'), pos: '24% 40%', t: 'Working title: when to scale a campaign, and when to stop', p: 'Article to be written by the Affluent Hub team.' },
-      { by: 'The Elephant · SEO', img: img('elephantM'), pos: '72% 55%', t: 'Working title: getting found in AI search results', p: 'Article to be written by the Affluent Hub team.' },
-      { by: 'The Deer · Lead generation', img: img('deerM'), pos: '84% 50%', t: 'Working title: why cheap leads are often the most expensive', p: 'Article to be written by the Affluent Hub team.' },
-      { by: 'The Tiger · E-commerce', img: img('tigerM'), pos: '20% 55%', t: 'Working title: turning a first order into a repeat customer', p: 'Article to be written by the Affluent Hub team.' }
+      { by: 'Analytics', img: img('owlM'), pos: '72% 45%', t: 'Working title: what to track before you spend a rupee on ads', p: 'Article to be written by the Affluent Hub team.' },
+      { by: 'AI automation', img: img('foxM'), pos: '82% 55%', t: 'Working title: answering every lead in under a minute', p: 'Article to be written by the Affluent Hub team.' },
+      { by: 'Performance marketing', img: img('eagleM'), pos: '24% 40%', t: 'Working title: when to scale a campaign, and when to stop', p: 'Article to be written by the Affluent Hub team.' },
+      { by: 'SEO', img: img('elephantM'), pos: '72% 55%', t: 'Working title: getting found in AI search results', p: 'Article to be written by the Affluent Hub team.' },
+      { by: 'Lead generation', img: img('deerM'), pos: '84% 50%', t: 'Working title: why cheap leads are often the most expensive', p: 'Article to be written by the Affluent Hub team.' },
+      { by: 'Real estate marketing', img: img('tigerM'), pos: '20% 55%', t: 'Working title: why most property leads never turn into site visits', p: 'Article to be written by the Affluent Hub team.' }
     ];
 
     /* Home first, so there is always a way back to the start (on the home page it scrolls to the top) */
@@ -2219,7 +2224,7 @@ export default class Site extends React.Component {
       trail: trail,
       services: services,
       heroWords: [{ t: 'Affluent', i: 0 }, { t: 'Hub', i: 1, br: true }, { t: 'AI', i: 2 }, { t: 'Marketing', i: 3, br: true }, { t: 'Agency', i: 4 }],
-      proof: [{ v: '150+', t: 'brands scaled' }, { v: '₹200 Cr+', t: 'revenue influenced' }, { v: '35%', t: 'average ROAS lift in 90 days' }],
+      proof: [{ v: '150+', t: 'brands grown' }, { v: '₹200 Cr+', t: 'in client sales driven' }, { v: '35%', t: 'more return on ad spend' }],
       logos1: logoRow(D.LOGOS.slice(0, 11)),
       logos2: logoRow(D.LOGOS.slice(11)),
       lionLines: lionLines,
@@ -2250,6 +2255,7 @@ export default class Site extends React.Component {
       sending: S.sending,
       sendLabel: S.sending ? 'Sending…' : 'Send and book my call',
       mailFail: S.sent && !S.mailOk,
+      sendErr: !!S.sendErr,
       sentText: S.mailOk ? 'Your details have reached our team. A strategist will call you to set up your free strategy session.' : 'We could not send your details by email just now. Send them to us on WhatsApp instead, or email us directly.',
       sentWaCls: S.mailOk ? 'btn-line' : 'btn-gold',
       sentWaLabel: S.mailOk ? 'Also message us on WhatsApp' : 'Send on WhatsApp',

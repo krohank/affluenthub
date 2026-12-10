@@ -1047,3 +1047,6 @@ html.mono-pre #main{opacity:0}
   .pk-t b{font-size:10px;line-height:1.1}
   .pk-no{font-size:8px}
 }
+
+/* contact form: inline error when sending fails (the form keeps its values and the visitor presses Send again) */
+.form-err{margin:14px 0 0;padding:12px 14px;border:1px solid rgba(214,120,96,.55);border-radius:10px;background:rgba(214,120,96,.1);color:#f1cfc4;font-size:14px;line-height:1.5}

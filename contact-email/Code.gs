@@ -13,7 +13,7 @@
  *   4. Copy the Web app URL (ends in /exec) into MAIL_SCRIPT in components/Site.jsx.
  */
 
-var TO = 'connect@afluenthub.com';          // who receives the enquiries
+var TO = 'affluenthub001@gmail.com';          // who receives the enquiries
 var FROM_NAME = 'Affluent Hub Website';     // sender name shown in the inbox
 var SITE = 'afluenthub.com';
 var NAVY = '#0c1631', GOLD = '#c9a45c', PAPER = '#f8f6f1', MUTED = '#6b7280';

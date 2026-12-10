@@ -210,7 +210,7 @@ export default function View({ v }) {
                 <div className={"hero-copy"}>
                   {" "}
                   <p className={"lbl kick"}>
-                    {"Mumbai · India and the Gulf"}
+                    {"Built for brands that want to lead"}
                   </p>
                   {" "}
                   <h1 className={"h1"}>
@@ -265,7 +265,7 @@ export default function View({ v }) {
                 {" "}
                 <a className={"scroll-cue"} href={"/"} data-go={"welcome"}>
                   <b className={"cue-story"}>
-                    {"Scroll to walk with the lion"}
+                    {"Scroll to step inside"}
                   </b>
                   <b className={"cue-plain"}>
                     {"Walk deeper"}
@@ -279,7 +279,7 @@ export default function View({ v }) {
                     <div className={"say"} ref={v?.rf?.say}>
                       {" "}
                       <p className={"lbl say-lbl"}>
-                        {"The lion · Guardian of the jungle"}
+                        {"Our promise"}
                       </p>
                       {" "}
                       {(v?.lionLines || []).map((l, $index) => (
@@ -304,7 +304,7 @@ export default function View({ v }) {
                               <svg aria-hidden={"true"}>
                                 <use href={"#wild-leaf"} />
                               </svg>
-                              {"A message from the wild · The cub"}
+                              {"A message from the wild"}
                             </p>
                             <p className={"cub-q"}>
                               {"“Please save our forest. I’m still growing up here.”"}
@@ -373,7 +373,7 @@ export default function View({ v }) {
                     <div className={"speak-copy"}>
                       {" "}
                       <p className={"lbl"} id={"speak-h"}>
-                        {"The lion · Guardian of the jungle"}
+                        {"Our promise"}
                       </p>
                       {" "}
                       <div className={"dialog"}>
@@ -441,26 +441,26 @@ export default function View({ v }) {
               <div className={"philo-in"}>
                 {" "}
                 <p className={"lbl rv"}>
-                  {"The jungle’s philosophy"}
+                  {"How we work"}
                 </p>
                 {" "}
                 <h2 className={"philo-h"}>
                   <span className={"ph1 rv"}>
-                    {"Nothing thrives alone."}
+                    {"Growth is a system."}
                   </span>
                   <span className={"ph2 rv"} style={$css("--d: .25s;")}>
-                    {"Not a forest."}
+                    {"The right plan."}
                   </span>
                   <span className={"ph2 rv"} style={$css("--d: .45s;")}>
-                    {"Not a community."}
+                    {"The right message."}
                   </span>
                   <span className={"ph2 rv"} style={$css("--d: .65s;")}>
-                    {"Not a business."}
+                    {"In front of the right buyer."}
                   </span>
                 </h2>
                 {" "}
                 <p className={"rv"} style={$css("--d: .85s;")}>
-                  {"A forest works because every part of it does its job. Growth works the same way: strategy, creative, media, automation and data, all feeding one living system."}
+                  {"Most agencies sell you one piece: the ads, or the website, or the reels. We run the whole system, so strategy, creative, media, automation and data all pull towards one number. Yours."}
                 </p>
                 {" "}
               </div>
@@ -546,8 +546,7 @@ export default function View({ v }) {
                             <img src={$s(b?.gridImg)} alt={""} loading={"lazy"} decoding={"async"} />
                             <span className={"pk-no"}>{`${String((b?.pi || 0) + 1).padStart(2, '0')}`}</span>
                             <span className={"pk-t"}>
-                              <b>{`${$s(b?.animal)}`}</b>
-                              <span>{`${$s(b?.short)}`}</span>
+                              <b>{`${$s(b?.service)}`}</b>
                             </span>
                           </a>
                         </li>
@@ -560,16 +559,6 @@ export default function View({ v }) {
                         <React.Fragment key={$index}>
                           {" "}
                           <article className={$s(b?.capCls)} data-k={$s(b?.k)} aria-labelledby={`cap-${$s(b?.k)}`}>
-                            {" "}
-                            <p className={"cap-n"}>
-                              <span>
-                                {`Chapter ${$s(b?.n)}`}
-                              </span>
-                              <i />
-                              <span>
-                                {`${$s(b?.animal)}`}
-                              </span>
-                            </p>
                             {" "}
                             <h3 className={"cap-h"} id={`cap-${$s(b?.k)}`}>
                               {`${$s(b?.service)}`}
@@ -624,7 +613,7 @@ export default function View({ v }) {
                               <svg aria-hidden={"true"}>
                                 <use href={"#wild-leaf"} />
                               </svg>
-                              {`A message from the wild · ${$s(b?.animal)}`}
+                              {"A message from the wild"}
                             </p>
                             <p className={"wild-q"}>
                               {`“${$s(b?.wildShort)}”`}
@@ -702,15 +691,6 @@ export default function View({ v }) {
                             </div>
                             {" "}
                             <div className={"fg-body"}>
-                              <p className={"cap-n"}>
-                                <span>
-                                  {`Chapter ${$s(b?.n)}`}
-                                </span>
-                                <i />
-                                <span>
-                                  {`${$s(b?.animal)}`}
-                                </span>
-                              </p>
                               <h3>
                                 {`${$s(b?.service)}`}
                               </h3>
@@ -961,7 +941,7 @@ export default function View({ v }) {
                   </div>
                   {" "}
                   <p className={"rv"}>
-                    {"The lion leads, but the jungle only works because every specialist is good at its job. Here is what that means when you hire us."}
+                    {"Great marketing only works when every specialist is excellent at their part, and all of them pull in the same direction. Here is what that means when you hire us."}
                   </p>
                   {" "}
                 </div>
@@ -972,7 +952,7 @@ export default function View({ v }) {
                     <React.Fragment key={$index}>
                       <li className={"rv"} style={$css(`--d: ${$s(w?.d)};`)}>
                         <span className={"why-n"}>
-                          {`${$s(w?.n)} · ${$s(w?.animal)}`}
+                          {`${$s(w?.n)}`}
                         </span>
                         <h3>
                           {`${$s(w?.t)}`}
@@ -1038,7 +1018,7 @@ export default function View({ v }) {
                 <div className={"cta-in"}>
                   {" "}
                   <p className={"lbl rv"}>
-                    {"The lion returns"}
+                    {"Your next move"}
                   </p>
                   {" "}
                   <h2 className={"cta-h rv"}>
@@ -1114,7 +1094,7 @@ export default function View({ v }) {
                   {"Every force in the jungle has a role."}
                 </h1>
                 <p>
-                  {"Ten specialists, one team. Pick the one you need, or let the lion bring them together into one growth system."}
+                  {"Ten specialists, one team. Pick the one you need, or let us bring them together into one growth system."}
                 </p>
               </div>
               {" "}
@@ -1132,7 +1112,7 @@ export default function View({ v }) {
                         <img src={$s(a?.imgM)} alt={""} loading={"lazy"} decoding={"async"} style={$css(`object-position: ${$s(a?.posTile)};`)} />
                         <span className={"dir-t"}>
                           <small>
-                            {`${$s(a?.n)} · ${$s(a?.animal)}`}
+                            {`${$s(a?.n)}`}
                           </small>
                           <b>
                             {`${$s(a?.service)}`}
@@ -1165,9 +1145,6 @@ export default function View({ v }) {
                         <b>
                           {`${$s(a?.n)}`}
                         </b>
-                        <strong>
-                          {`${$s(a?.animal)}`}
-                        </strong>
                       </p>
                       {" "}
                       <h2>
@@ -1406,9 +1383,6 @@ export default function View({ v }) {
                       <div className={"val"}>
                         <img src={$s(v?.img)} alt={""} loading={"lazy"} decoding={"async"} style={$css(`object-position: ${$s(v?.pos)};`)} />
                         <div>
-                          <small>
-                            {`${$s(v?.animal)}`}
-                          </small>
                           <h3>
                             {`${$s(v?.t)}`}
                           </h3>
@@ -1581,10 +1555,10 @@ export default function View({ v }) {
                     <svg aria-hidden={"true"}>
                       <use href={"#wild-leaf"} />
                     </svg>
-                    {"The lion"}
+                    {"Affluent Hub"}
                   </p>
                   <p>
-                    {"“The clearing is always open. Tell us where you want to go.”"}
+                    {"“The door is always open. Tell us where you want to go.”"}
                   </p>
                 </div>
                 {" "}
@@ -1611,16 +1585,6 @@ export default function View({ v }) {
                       <p>
                         {`${$s(v?.sentText)}`}
                       </p>
-                      <div style={$css("display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px;")}>
-                        <a className={$s(v?.sentWaCls)} href={$s(v?.sentWa)} target={"_blank"} rel={"noopener"}>
-                          {`${$s(v?.sentWaLabel)}`}
-                        </a>
-                        {v?.mailFail ? (
-                          <a className={"wood-btn alt"} href={$s(v?.sentMail)}>
-                            {"Email connect@afluenthub.com"}
-                          </a>
-                        ) : null}
-                      </div>
                     </div>
                     {" "}
                   </>
@@ -1719,6 +1683,11 @@ export default function View({ v }) {
                           {"We only use your details to contact you about this request."}
                         </span>
                       </div>
+                      {v?.sendErr ? (
+                        <p className={"form-err"} role={"alert"}>
+                          {"We couldn’t send that just now. Please check your connection and press the button again. Nothing you typed has been lost."}
+                        </p>
+                      ) : null}
                       {" "}
                     </form>
                     {" "}
@@ -1845,7 +1814,7 @@ export default function View({ v }) {
                   {"You’ve wandered off the trail."}
                 </h1>
                 <p className={"sec-p"} style={$css("margin-bottom: 30px;")}>
-                  {"This page doesn’t exist, or the path has grown over. Let the lion lead you back."}
+                  {"This page doesn’t exist, or the path has grown over. Let us lead you back."}
                 </p>
                 <a className={"wood-btn"} href={"/"}>
                   {"Back to the jungle"}
