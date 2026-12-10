@@ -1,4 +1,5 @@
 import './globals.css';
+import { SITE_URL, SHARE_DESC, SHARE_IMAGE, shareFor } from '../lib/routes';
 
 export const metadata = {
   title: 'Affluent Hub — Digital Marketing Agency for India and the Gulf',
@@ -10,6 +11,16 @@ export const metadata = {
     apple: '/apple-touch-icon.png',
   },
   description: 'Affluent Hub is an AI-powered digital marketing agency in Mumbai serving India and the Gulf: performance marketing, SEO, creative, social media, lead generation, e-commerce growth, analytics, AI automation and websites.',
+  metadataBase: new URL(SITE_URL),
+  /* the card people see when the link is shared on WhatsApp, LinkedIn, Facebook or X */
+  openGraph: shareFor('Affluent Hub — AI Marketing Agency for India and the Gulf', '/'),
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Affluent Hub — AI Marketing Agency for India and the Gulf',
+    description: SHARE_DESC,
+    images: [SHARE_IMAGE.url],
+  },
+  robots: { index: true, follow: true },
 };
 
 export const viewport = {

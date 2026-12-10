@@ -45,6 +45,7 @@ export default class IntroFilm {
             active--;
             if (b && !self.dead) {
               self.blobs[idx] = b;
+              self.loaded = (self.loaded || 0) + 1;   /* how many frames have arrived (autoplay waits for enough of them) */
               if (idx === 1) { self.ready = true; if (self.onReady) { try { self.onReady(); } catch (e) {} } }
               if (self.visible && Math.abs(idx - (1 + self.f * (self.n - 1))) < 9) self.decode(idx);   /* the rest decode when the playhead nears them */
             }

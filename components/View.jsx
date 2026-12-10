@@ -112,10 +112,6 @@ export default function View({ v }) {
         {v?.menuOpen ? (
           <>
             {" "}
-            <a href={"/"}>
-              {"Home"}
-            </a>
-            {" "}
             {(v?.navItems || []).map((n, $index) => (
               <React.Fragment key={$index}>
                 <a href={$s(n?.href)} className={$s(n?.cls)}>
@@ -226,7 +222,7 @@ export default function View({ v }) {
                               {`${$s(w?.t)}`}
                             </i>
                           </span>
-                          {w?.br ? <br /> : " "}
+                          {w?.br ? <>{" "}<br /></> : " "}
                         </React.Fragment>
                       ))}
                     </span>
@@ -530,18 +526,33 @@ export default function View({ v }) {
                     <div className={"film-intro"}>
                       {" "}
                       <p className={"lbl"}>
-                        {"Meet the specialists"}
+                        {"The pack"}
                       </p>
                       {" "}
                       <h2 className={"film-h"} id={"film-h"}>
-                        {"Ten specialists are hiding in this jungle."}
+                        {"Ten specialists."}<br /><em>{"One growth team."}</em>
                       </h2>
                       {" "}
                       <p>
-                        {"Each one runs a part of your growth. Keep scrolling, and they’ll come out to show you what they do."}
+                        {"Strategy, ads, AI, creative, SEO and more, each led by its own expert. Scroll, and they step out one by one."}
                       </p>
                       {" "}
                     </div>
+                    {" "}
+                    <ul className={"pack"} aria-label={"Our ten specialists"}>
+                      {(v?.beasts || []).map((b, $index) => (
+                        <li key={$index} className={"pk"} style={$css(`--n: ${$s(b?.pi)}; --fx: ${$s(b?.pkx)};`)}>
+                          <a href={$s(b?.href)}>
+                            <img src={$s(b?.gridImg)} alt={""} loading={"lazy"} decoding={"async"} />
+                            <span className={"pk-no"}>{`${String((b?.pi || 0) + 1).padStart(2, '0')}`}</span>
+                            <span className={"pk-t"}>
+                              <b>{`${$s(b?.animal)}`}</b>
+                              <span>{`${$s(b?.short)}`}</span>
+                            </span>
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
                     {" "}
                     <div className={"caps"}>
                       {" "}
